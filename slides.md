@@ -369,7 +369,7 @@ $$
 - LP $i$ trades at speed $\nu$ in the CEX
 
 $$
-q_t^\star=q_0+\int_0^t\nu_s^\star\,\mathrm ds,
+q_t^\nu=q_0+\int_0^t\nu_s\,\mathrm ds,
 \qquad q_0=-y_0.
 $$
 
@@ -415,16 +415,17 @@ The two penalties account for residual inventory risk after hedging.
 # Stage two: costly trading in the CEX
 
 - Residual net inventory exposure: $q_t^\nu+y_t$.
-- Expected risk-adjusted PnL per LP when all LPs use the equilibrium CEX trading rate $\nu_t^\star$
+- LP $i$ maximises expected risk-adjusted PnL given the other LPs' trading rate $u$.
 
 $$
 \begin{aligned}
-\mathcal V[N]=\mathbb E\Bigg[{}&
+\mathcal V[N;u]=\sup_{\nu\in\mathcal A_2}\mathbb E\Bigg[{}&
 \underbrace{\frac1N\int_0^T\Pi(F_t,\kappa)\,\mathrm dt
 +x_T+y_TF_T}_{\text{DEX wealth and fee share}}
-+\underbrace{q_T^\star F_T
--\int_0^T(F_t+N\eta\nu_t^\star)\nu_t^\star\,\mathrm dt}_{\text{CEX wealth}}-\underbrace{x_0}_\text{initial wealth} \\&-\underbrace{\frac\phi2\int_0^T(q_t^\star+y_t)^2\,\mathrm dt}_{\text{running penalty}}
--\underbrace{\frac\alpha2(q_T^\star+y_T)^2}_{\text{terminal penalty}}\Bigg].
++\underbrace{q_T^\nu F_T
+-\int_0^T\bigl(F_t+\eta(u_t+\nu_t)\bigr)\nu_t\,\mathrm dt}_{\text{CEX wealth}}-\underbrace{x_0}_{\text{initial wealth}}\\
+&-\underbrace{\frac\phi2\int_0^T(q_t^\nu+y_t)^2\,\mathrm dt}_{\text{running penalty}}
+-\underbrace{\frac\alpha2(q_T^\nu+y_T)^2}_{\text{terminal penalty}}\Bigg].
 \end{aligned}
 $$
 
@@ -454,54 +455,13 @@ Higher $\phi$ makes the CEX hedge track changes in DEX reserves more closely.
 
 <!--
 Duration: 45 seconds.
-Speaking schedule: 10:55–11:40. Cumulative: 11:40.
+Speaking schedule: 9:05–9:50. Cumulative: 9:50.
 Source: paper/paper_revised_1.tex, fig:paths.
 At N=1 the marginal cost coefficient is 2 eta. The left panel uses phi=0.5
 and psi=5. The right panel uses phi=200 and psi=100. Normalising by initial
 reserves removes the scale of the pool. Both panels have F_0=T=1, sigma=0.2,
 gamma=0.05, eta=0.01, alpha=1 and R=0.02.
 -->
----
-class: discussion paper-talk objective-slide
----
-
-# Stage two: the LP's control problem
-
-- Step 1: LP $i$ chooses $\nu$ as a best response to the other LPs' trading rate $u$.
-
-$$
-\begin{aligned}
-\sup_{\nu\in\mathcal A_2}\;\mathbb E\Bigg[
-&\underbrace{q_T^\nu F_T
--\int_0^T\bigl(F_t+\eta(u_t+\nu_t)\bigr)\nu_t\,\mathrm dt}_{\text{terminal CEX wealth}}\\[0.3em]
-&-\underbrace{\frac\phi2\int_0^T(q_t^\nu+y_t)^2\,\mathrm dt}_{\text{running inventory penalty}}
--\underbrace{\frac\alpha2(q_T^\nu+y_T)^2}_{\text{terminal inventory penalty}}
-\Bigg].
-\end{aligned}
-$$
-
-<br>
-
-$\nu\in\mathcal A_2$: progressively measurable, $\mathbb E\int_0^T|\nu_t|^2\,\mathrm dt<\infty$
-
-<br>
-
-- Step 2: We look for a symmetric equilibrium
-$$
-u_t = (N-1)\nu_t^\star
-$$
-
-<!--
-Duration: 110 seconds.
-Speaking schedule: 9:05–10:55. Cumulative: 10:55.
-Source: paper/paper_revised_1.tex, eqn:criterion and eqn:criterion2 (P).
-For fixed N, depth and the DEX fee share are independent of LP i's CEX
-control. The best-response problem keeps u fixed. Symmetry is imposed after
-the best response, when each of the other N-1 LPs also uses the equilibrium
-strategy. The penalties measure deviations from a fully offset inventory.
--->
-
-
 ---
 
 # Stage three: price-sensitive liquidity takers
@@ -547,7 +507,7 @@ $$
 
 <!--
 Duration: 40 seconds.
-Speaking schedule: 11:40–12:20. Cumulative: 12:20.
+Speaking schedule: 9:50–10:30. Cumulative: 10:30.
 Source: paper/paper_revised_1.tex, eq:askprice with fee, eq:askpricefee,
 and eq:bidpricefee.
 Start stage three with the prices faced by a liquidity taker. The exact
@@ -594,7 +554,7 @@ Deeper liquidity raises pool fee revenue. Each LP receives $\Pi_T/N$.
 
 <!--
 Duration: 95 seconds.
-Speaking schedule: 12:20–13:55. Cumulative: 13:55.
+Speaking schedule: 10:30–12:05. Cumulative: 12:05.
 Source: paper/paper_revised_1.tex, eqn:criterionLT and eq:Pi.
 The displayed objective uses the curvature of the general CFM level function.
 Pi_T is cumulative pool fee revenue. Pi(F_t,kappa) is the conditional expected
@@ -615,13 +575,15 @@ The paper derives the hedging and entry results for general CFMs. Here we specia
 
 $$
 \begin{aligned}
-f(X,Y)&=XY, &\varphi(Y,\kappa)&=\frac{\kappa^2}{Y},\\[0.6em]
+f(X,Y)&=XY, &\varphi(Y,\kappa)&=\frac{\kappa^2}{Y},\\[2em]
 F_t=-\partial_1\varphi(Y_t,\kappa)
 &=\frac{\kappa^2}{Y_t^2}, &
 \partial_{11}\varphi(Y_t,\kappa)
 &=\frac{2\kappa^2}{Y_t^3}=\frac{2F_t^{3/2}}{\kappa}.
 \end{aligned}
 $$
+
+<br>
 
 $$
 Y_t=\frac{\kappa}{\sqrt{F_t}},\qquad
@@ -631,7 +593,7 @@ $$
 
 <!--
 Duration: 35 seconds.
-Speaking schedule: 13:55–14:30. Cumulative: 14:30.
+Speaking schedule: 12:05–12:40. Cumulative: 12:40.
 Source: paper/paper_revised_1.tex, sec:modelsolution, sec:cpms and eq:uniswap2.
 The general model uses the level function and the inverse marginal price.
 The constant-product formulas make the trading volumes and entry condition
@@ -660,13 +622,54 @@ $$
 
 <!--
 Duration: 55 seconds.
-Speaking schedule: 14:30–15:25. Cumulative: 15:25.
+Speaking schedule: 12:40–13:35. Cumulative: 13:35.
 Source: paper/paper_revised_1.tex, eqn:criterionLT, eq:deltastar, eq:Pi CPM
 and eq:gamma def.
 Substitute the CPM curvature into the LT's first-order condition. Compensating
 the Poisson arrivals gives the pool's fee rate. With fixed wealth per LP, the
 increase in pool fees as N rises offsets the smaller share of fees each LP receives.
 -->
+
+---
+class: discussion paper-talk objective-slide
+---
+
+# Stage two: the LP's control problem
+
+- Step 1: LP $i$ chooses $\nu$ as a best response to the other LPs' trading rate $u$.
+
+$$
+\begin{aligned}
+\sup_{\nu\in\mathcal A_2}\;\mathbb E\Bigg[
+&\underbrace{q_T^\nu F_T
+-\int_0^T\bigl(F_t+\eta(u_t+\nu_t)\bigr)\nu_t\,\mathrm dt}_{\text{terminal CEX wealth}}\\[0.3em]
+&-\underbrace{\frac\phi2\int_0^T(q_t^\nu+y_t)^2\,\mathrm dt}_{\text{running inventory penalty}}
+-\underbrace{\frac\alpha2(q_T^\nu+y_T)^2}_{\text{terminal inventory penalty}}
+\Bigg].
+\end{aligned}
+$$
+
+<br>
+
+$\nu\in\mathcal A_2$: progressively measurable, $\mathbb E\int_0^T|\nu_t|^2\,\mathrm dt<\infty$
+
+<br>
+
+- Step 2: We look for a symmetric equilibrium
+$$
+u_t = (N-1)\nu_t^\star
+$$
+
+<!--
+Duration: 110 seconds.
+Speaking schedule: 13:35–15:25. Cumulative: 15:25.
+Source: paper/paper_revised_1.tex, eqn:criterion and eqn:criterion2 (P).
+For fixed N, depth and the DEX fee share are independent of LP i's CEX
+control. The best-response problem keeps u fixed. Symmetry is imposed after
+the best response, when each of the other N-1 LPs also uses the equilibrium
+strategy. The penalties measure deviations from a fully offset inventory.
+-->
+
 
 ---
 
