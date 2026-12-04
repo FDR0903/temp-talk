@@ -1,1715 +1,1482 @@
 ---
-theme: default
+theme: frankfurt
 colorSchema: light
-layout: seminar
-aspectRatio: 16/9
-canvasWidth: 980
-title: The Economics of Regulating Tokenized Securities
+layout: cover
+class: text-center paper-talk
+title: Equilibrium liquidity and risk offsetting
 titleTemplate: '%s'
-author: Álvaro Cartea, Fayçal Drissi, Fahad Saleh
+author: Fayçal Drissi
 fonts:
-  sans: Seminar Sans
-  local: Seminar Sans
-transition: none
+  local: Montserrat, Roboto Mono, Roboto Slab
+themeConfig:
+  paginationX: disabled
+  paginationY: disabled
+  paginationPagesDisabled: [1]
+infoLine: true
+date: '18/10/2026'
 drawings:
   enabled: false
 mdc: true
 defaults:
-  layout: seminar
+  class: discussion paper-talk
 ---
 
-<div class="sem-box sem-blue" style="left:189.87px;top:136.25px;width:600.26px;height:151px;background:#fff;">
+# <small>Equilibrium Liquidity and Risk Offsetting<br>in Decentralised Markets</small>
 
+<br>
 
+### Fayçal Drissi · Sebastian Jaimungal · Xuchen Wu
 
-</div>
+University of Oxford · University of Toronto
 
-<div class="seminar-block " style="top:169.76px;left:0px;right:auto;width:980px;font-size:37.2px;text-align:center;line-height:1.389;">
-
-**The Economics of Regulating**<br>**Tokenized Securities**
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:354.22px;left:0px;right:auto;width:980px;text-align:center;">
-
-**Álvaro Cartea<sup>1</sup>, Fayçal Drissi<sup>1</sup>, Fahad Saleh<sup>2</sup>**
-
-</div>
-
-<div class="seminar-block sem-muted sem-small" style="top:418.52px;left:0px;right:auto;width:980px;text-align:center;">
-
-<sup>1</sup>University of Oxford &nbsp;&nbsp; <sup>2</sup>University of Florida
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 1/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Project Crypto and Tokenization Adoption"
-clicks: 2
----
-
-<div class="seminar-block sem-bullet" style="top:22px;left:108.39px;right:auto;width:831.61px;font-size:21.53px;font-weight:700;text-align:left;">
-
-## Project Crypto: U.S. SEC's initiative to move U.S. financial markets onchain
-
-</div>
-
-<figure style="position:absolute;top:65px;left:90px;width:800px;margin:0;">
-<img src="./images/tokenizationsize.png" alt="RWA.xyz stacked area chart showing growth in tokenized asset value across asset classes, with labeled dates from January 2024 to September 2026" style="display:block;width:100%;height:auto;" />
-<figcaption style="margin-top:6px;font-size:12px;line-height:1.2;text-align:center;">Tokenized assets across asset classes · RWA.xyz</figcaption>
-</figure>
-
-<div class="seminar-block sem-bullet" style="top:391px;left:108.39px;right:auto;width:831.61px;font-size:24px;text-align:left;" v-click="1">
-
-**Tokenization remains trivial in scale**
-
-</div>
-
-<div class="sem-box sem-orange" style="left:101.06px;top:428px;width:349.13px;height:70px;" v-click="1">
-
-</div>
-
-<div class="sem-box sem-blue" style="left:529.81px;top:428px;width:349.13px;height:70px;" v-click="1">
-
-</div>
-
-<div class="seminar-block " style="top:435px;left:101.06px;right:auto;width:349.13px;font-size:20.5px;text-align:center;" v-click="1">
-
-**Tokenized Stocks**
-
-</div>
-
-<div class="seminar-block " style="top:462px;left:101.06px;right:auto;width:349.13px;font-size:27px;text-align:center;" v-click="1">
-
-&#36;3.7 billion
-
-</div>
-
-<div class="seminar-block " style="top:435px;left:529.81px;right:auto;width:349.13px;font-size:20.5px;text-align:center;" v-click="1">
-
-**U.S. Equity Market**
-
-</div>
-
-<div class="seminar-block " style="top:462px;left:529.81px;right:auto;width:349.13px;font-size:27px;text-align:center;" v-click="1">
-
-&#36;78.7 trillion
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:510px;left:108.39px;right:auto;width:831.61px;font-size:23.57px;text-align:left;" v-click="2">
-
-Stringent regulation can explain this lack of adoption
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 2/25. Text and mathematics remain editable. -->
-<!-- Growth chart added from slides_old.md, "Tokenization is growing". -->
-
----
-layout: seminar
-title: "Why Hold Securities Onchain?"
-clicks: 1
----
-
-# Why Hold Securities Onchain?
-
-<div class="seminar-block " style="top:114.02px;">
-
-Investors can hold the same securities offchain.
-
-</div>
-
-<div class="seminar-block " style="top:167.8px;">
-
-Holding onchain introduces novel risks and costs.
-
-</div>
-
-<div class="seminar-block " style="top:221.58px;" v-click="1">
-
-Investors hold a tokenized security only if holding it offers an incremental incentive over holding the security offchain.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 3/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Onchain holdings are endogenous"
-clicks: 1
----
-
-# Onchain holdings are endogenous
-
-<div class="seminar-block sem-bullet" style="top:88px;left:108.39px;right:auto;width:831.61px;">
-
-Investors decide how much to hold onchain by comparing:
-
-</div>
-
-<div class="seminar-block sem-bullet sem-small" style="top:126px;left:155.53px;right:auto;width:784.47px;">
-
-Incentives to hold a security onchain
-
-</div>
-
-<div class="seminar-block sem-bullet sem-small" style="top:160px;left:155.53px;right:auto;width:784.47px;">
-
-Incentives to hold a security offchain
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:254px;left:108.39px;right:auto;width:831.61px;">
-
-Investors hold securities onchain only if compensated for incremental risks and costs
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:331px;left:108.39px;right:auto;width:831.61px;">
-
-In equilibrium, investors expand their onchain holdings until they are indifferent between onchain & offchain
-
-</div>
-
-<div class="sem-box sem-orange" style="left:39.81px;top:410px;width:900.38px;height:110px;" v-click="1">
-
-</div>
-
-<div class="seminar-block" style="top:426px;left:39.81px;right:auto;width:900.38px;font-size:20.5px;text-align:center;" v-click="1">
-
-**Equilibrium condition:** size of the tokenized market is such that
-
-</div>
-
-<div class="seminar-block" style="top:469px;left:39.81px;right:auto;width:900.38px;font-size:21.53px;text-align:center;white-space:nowrap;" v-click="1">
-
-**Incremental Onchain Incentive = Incremental Onchain Costs and Priced Risks**
-
-</div>
-
----
-layout: seminar
-title: "Incremental Onchain Incentive"
-clicks: 1
----
-
-# Incremental Onchain Incentive
-
-<div class="seminar-block sem-bullet" style="top:120.48px;left:108.39px;right:auto;width:831.61px;">
-
-The primary incentive to hold a security onchain is yield.
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:180.72px;left:108.39px;right:auto;width:831.61px;">
-
-Investors may accrue yield because they possess custody of their token.
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:240.96px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-Investors most commonly earn this yield by supplying their tokens as liquidity to traders
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:350px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-**Yield farming**: earn fees from traders (Malinova and Park 2024).
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 4/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Yield farming"
-clicks: 1
----
-
-# Yield farming
-
-<div class="seminar-block sem-bullet" style="top:120.48px;left:108.39px;right:auto;width:831.61px;">
-
-Yield farming generates a two-way positive externality between trading and liquidity provision
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:228.72px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-More trading → more yield → attracts more liquidity (indifference condition)
-
-→ more liquidity lowers trading costs → attracts more trading
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:336.96px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-High trading and high liquidity thus sustain each other in equilibrium
-
-</div>
-
----
-layout: seminar
-title: "The Role of Regulation"
-clicks: 1
----
-
-# The Role of Regulation
-
-<div class="seminar-block sem-bullet" style="top:88px;left:108.39px;right:auto;width:831.61px;">
-
-Regulation affects the tokenized market through the two-way externality.
-
-</div>
-
-<div class="seminar-block sem-bullet sem-small" style="top:151px;left:155.53px;right:auto;width:784.47px;">
-
-Tighter regulation requires issuers to admit fewer traders
-
-</div>
-
-<div class="seminar-block sem-bullet sem-small" style="top:196px;left:155.53px;right:auto;width:784.47px;">
-
-Fewer traders lower yield
-
-</div>
-
-<div class="seminar-block sem-bullet sem-small" style="top:241px;left:155.53px;right:auto;width:784.47px;">
-
-Investors then supply less liquidity (indifference condition)
-
-</div>
-
-<div class="seminar-block sem-bullet sem-small" style="top:286px;left:155.53px;right:auto;width:784.47px;">
-
-Less liquidity raises trading costs and reduces trading further
-
-</div>
-
-<div class="seminar-block sem-bullet sem-small" style="top:331px;left:155.53px;right:auto;width:784.47px;">
-
-Low trading and low liquidity thus sustain each other
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:416px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-When regulation is sufficiently stringent, the tokenized market becomes too small for the issuer to recover the cost of tokenizing.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 5/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "SEC Innovation Exemption"
-clicks: 2
----
-
-# SEC Innovation Exemption
-
-<div class="seminar-block sem-bullet" style="top:88px;left:108.39px;right:auto;width:831.61px;">
-
-Regulation that restricts trading in this way is already in place
-
-</div>
-
-<div class="seminar-block " style="top:165px;">
-
-SEC, Release No. 34-106402 (September 17, 2026):
-
-</div>
-
-<div class="sem-box sem-blue" style="left:61.68px;top:245px;width:857.51px;height:117.61px;border-radius:10.8px;">
-
-
-
-</div>
-
-<div class="seminar-block " style="top:273.57px;left:92.31px;right:auto;width:800px;">
-
-*“Tier 1 Tokenized NMS Stock traded on a TSV . . . cannot exceed . . .*
-
-</div>
-
-<div class="seminar-block " style="top:308.98px;left:104.09px;right:auto;width:800px;">
-
-*0.25 percent of the average daily share volume during the prior month . . . ”*
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 6/25. Text and mathematics remain editable. -->
+<br>
 
 <!--
-  ---
-layout: seminar
-title: "Regulation policy"
-  ---
-
-# Regulation policy
+Duration: 20 seconds.
+Speaking schedule: 0:00–0:20. Cumulative: 0:20.
+Source: OR Revision 1/paper_revised.tex, title and authors, lines 23–32.
+The main slides are timed for 40 minutes, leaving 5 minutes for discussion.
+The model and results come from the revised paper. The notes identify the sources.
 -->
 
-<div class="seminar-block sem-bullet" style="top:385px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-A volume cap limits the trading that generates yield
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:431px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-It acts directly on the two-way externality
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:477px;left:108.39px;right:auto;width:831.61px;" v-click="2">
-
-The level of the cap is a policy choice
-
-</div>
-
 ---
-layout: seminar
-title: "Main Result"
+section: Introduction
+class: discussion paper-talk amm-motivation-slide
 ---
 
-# Main Result
+# Some news
 
-<div class="sem-box sem-blue" style="left:98px;top:125.13px;width:784.01px;height:91.87px;font-size:25.83px;">
+- Decentralised exchanges (DEXs) supply the liquidity needed to trade **tokenised assets** on-chain.
 
-Sufficiently stringent regulation renders tokenization non-viable.
 
-</div>
+- **SEC oder: Innovation Exemption (17 September 2026).**  exempts venues trading tokenised securities through (permissioned) DEX pools from the definition of “exchange”, and eligible liquidity providers from the definition of “dealer”
 
-<div class="seminar-block sem-small sem-muted" style="top:275.27px;left:409.36px;right:auto;width:400px;">
 
-Tighter regulation
+<figure>
+  <img src="./images/tokenizationsize.png" alt="Stacked area chart showing growth in the value of tokenised assets from 2024 to 2026 across stocks, Treasury debt, commodities and other categories." />
+  <figcaption>Value of tokenised assets by category · RWA.xyz</figcaption>
+</figure>
 
-</div>
-
-<div class="seminar-block sem-small sem-muted" style="top:308.57000000000005px;left:342.87px;right:auto;width:50px;">
-
-$\implies$
-
-</div>
-<div class="seminar-block sem-small sem-muted" style="top:308.85px;left:409.36px;right:auto;width:450px;">
-
-Less traders
-
-</div>
-
-<div class="seminar-block sem-small sem-muted" style="top:342.15000000000003px;left:342.87px;right:auto;width:50px;">
-
-$\implies$
-
-</div>
-<div class="seminar-block sem-small sem-muted" style="top:342.43px;left:409.36px;right:auto;width:510px;">
-
-Lower onchain investment<br><span style="font-size:18.5px;">(investor indifference and the two-way externality)</span>
-
-</div>
-
-<div class="seminar-block sem-small sem-muted" style="top:409.32000000000005px;left:342.87px;right:auto;width:50px;">
-
-$\implies$
-
-</div>
-<div class="seminar-block sem-small sem-muted" style="top:409.6px;left:409.36px;right:auto;width:450px;">
-
-Unprofitable issuance
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 7/25. Text and mathematics remain editable. -->
+<!--
+Duration: 40 seconds.
+Speaking schedule: 0:20–1:00. Cumulative: 1:00.
+Source: RWA.xyz, tokenised asset value by category.
+Source: [SEC Release No. 34-106402](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf), sections I, IV and V.
+The chart measures asset value. As more assets are tokenised, a separate question
+is how investors can trade them. The SEC order covers tokenised National Market
+System (NMS) stocks and limits dealer relief to qualifying firms supplying liquidity
+with their own capital. What determines how much liquidity AMM pools attract,
+and how do those providers manage their inventory risk?
+-->
 
 ---
-layout: seminar
-title: "Model Overview"
-clicks: 3
+class: discussion paper-talk participants-slide
 ---
 
-# Model Overview
+# Decentralised Exchange
 
-<svg class="sem-svg" viewBox="0 0 980 551.25" aria-hidden="true">
-<defs><marker id="model-arrow" viewBox="0 0 8 6" refX="8" refY="3" markerWidth="8" markerHeight="6" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#64748b" /></marker><marker id="model-blue" viewBox="0 0 8 6" refX="8" refY="3" markerWidth="8" markerHeight="6" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#3498db" /></marker><marker id="model-orange" viewBox="0 0 8 6" refX="8" refY="3" markerWidth="8" markerHeight="6" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#f39c12" /></marker></defs>
-<path v-click="3" d="M434.46 312.34 L248.09 405.51" stroke="#64748b" stroke-width=".86" marker-end="url(#model-arrow)" />
-<path v-click="1" d="M546.4 312.34 L732.78 405.51" stroke="#64748b" stroke-width=".86" marker-end="url(#model-arrow)" />
-<path v-click="2" d="M306.68 437.48 H674.18" stroke="#3498db" stroke-width=".86" marker-end="url(#model-blue)" />
-<path v-click="3" d="M490.43 189.41 V256.79" stroke="#f39c12" stroke-width=".86" marker-end="url(#model-orange)" />
+- A DEX operates as a pool of reserves for a reference asset $X$ and a risky asset $Y$
+
+- Two types of agent
+
+<div class="columns participant-roles">
+<div>
+
+### Liquidity providers (LPs)
+
+- deposit reserves $(X_0,Y_0)$ into a pool
+- held passively over $[0, T]$
+- reserves act as counterparty to trades.
+
+</div>
+
+<svg class="dex-connector" viewBox="0 0 192 80" role="img" aria-label="Liquidity providers supply the DEX. Liquidity takers buy from and sell to the DEX.">
+  <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 40 H54 M46 34 L54 40 L46 46" />
+    <path d="M138 40 H190 M146 34 L138 40 L146 46 M182 34 L190 40 L182 46" />
+    <circle cx="96" cy="40" r="35" fill="white" />
+  </g>
+  <text x="96" y="40" fill="currentColor" text-anchor="middle" dominant-baseline="central">DEX</text>
 </svg>
 
-<div class="sem-box sem-node" style="left:367.93px;top:256.79px;width:245px;height:55.12px;border-color:#3498db;">
+<div>
 
-**Issuer**
+### Liquidity takers (LTs)
 
-</div>
+- Buy or sell the risky asset against the pool
 
-<div class="sem-box sem-node" style="left:61.68px;top:409.91px;width:245px;height:55.13px;border-color:#64748b;">
-
-**Traders**
+- Each trade changes the composition of reserves
 
 </div>
-
-<div class="sem-box sem-node" style="left:674.18px;top:409.91px;width:245px;height:55.13px;border-color:#64748b;">
-
-**Investors**
-
 </div>
 
-<div class="seminar-block sem-label sem-muted" style="top:353.43px;left:215.87px;right:auto;width:160px;" v-click="3">
+<br>
 
-screens traders
+<v-click :at="1">
 
-</div>
-
-<div class="seminar-block sem-label sem-muted" style="top:341.53px;left:652.27px;right:auto;width:220px;line-height:1.187;" v-click="1">
-
-receives fees<br>proportional to AUM
-
-</div>
-
-<div class="seminar-block sem-label sem-accent" style="top:444.69px;left:385.8px;right:auto;width:300px;" v-click="2">
-
-trading revenue
-
-</div>
-
-<div class="sem-box sem-orange sem-node" style="left:367.93px;top:134.28px;width:245px;height:55.13px;" v-click="3">
-
-**Regulator**
-
-</div>
-
-<div class="seminar-block sem-label" style="top:213.94px;left:499.15px;right:auto;width:260px;color:#000;" v-click="3">
-
-imposes cap on illicit trading / all trading
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 10/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "The model in practice"
-clicks: 1
----
-
-# The model in practice
-
-<div class="seminar-block sem-bullet" style="top:74px;left:108.39px;right:auto;width:831.61px;">
-
-Issuer: an asset manager issuing a tokenized fund
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:114px;left:108.39px;right:auto;width:831.61px;">
-
-Fund managers earn a proportional fee on onchain AUM
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:154px;left:108.39px;right:auto;width:831.61px;" v-click="1">
-
-The issuer implements screens (identity checks, transfer restrictions, volume cap) in the token contract
-
-</div>
-
-<div class="sem-box" style="left:61.68px;top:235px;width:857.51px;height:140px;border-color:#888;border-radius:10.8px;" v-click="1">
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:247px;left:85px;right:auto;width:810px;font-size:20.5px;" v-click="1">
-
-**BlackRock USD Institutional Digital Liquidity Fund (BUIDL)**
-
-</div>
-
-<div class="seminar-block" style="top:282px;left:85px;right:auto;width:810px;font-size:19.5px;" v-click="1">
-
-• Tokenized money market fund with underlying assets at BNY Mellon
-
-</div>
-
-<div class="seminar-block" style="top:310px;left:85px;right:auto;width:810px;font-size:19.5px;" v-click="1">
-
-• Ownership registered onchain by a SEC-registered transfer agent
-
-</div>
-
-<div class="seminar-block" style="top:338px;left:85px;right:auto;width:810px;font-size:19.5px;" v-click="1">
-
-• Every transfer gated by a compliance check at the token contract level
-
-</div>
-
-<div class="seminar-block" style="top:394px;left:18.37px;right:auto;width:943.3px;height:130px;overflow:hidden;" v-click="1">
-
-<img src="./images/seminar-transfer-code.png" alt="BUIDL transfer-restriction code calling getComplianceService().validateTransfer before executing a transfer." style="display:block;width:943.3px;height:auto;transform:translateY(-65px);" />
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 8/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Issuer: Screening"
-clicks: 1
----
-
-# Issuer: Screening
-
-<div class="seminar-block " style="top:112.63px;">
-
-Traders arrive at Poisson rate $\lambda>0$.
-
-</div>
-
-<div class="seminar-block " style="top:159.98px;">
-
-A fraction $\mu\in(0,1)$ are **legitimate**; the rest are **illicit**.
-
-</div>
-
-<div class="seminar-block " style="top:207.63px;">
-
-The issuer chooses acceptance rate $\pi\in(0,1]$ and precision $\rho\geq1$, thereby implying<br>
-<span style="font-size:20.5px;">(signal detection theory; Peterson et al., 1954):</span>
-
-</div>
-
-<div class="seminar-block sem-muted" style="top:290.62px;left:123.28px;right:auto;width:392.23px;text-align:right;font-style:italic;white-space:nowrap;">
-
-Legitimate Trader Accept Probability:
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:271.5px;left:541.88px;right:auto;width:294px;">
+The trading function determines feasible reserves:
 
 $$
-q_L(\rho,\pi)=\frac{\rho}{\mu\rho+(1-\mu)}\cdot\pi
+f(X_0,Y_0) = \kappa^2 =  f(X_t,Y_t), \qquad t\in[0,T]
 $$
 
-</div>
+</v-click>
 
-<div class="seminar-block sem-muted" style="top:356.23px;left:123.28px;right:auto;width:392.23px;text-align:right;font-style:italic;white-space:nowrap;">
-
-Illicit Trader Accept Probability:
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:337.1px;left:541.88px;right:auto;width:294px;">
-
-$$
-q_I(\rho,\pi)=\frac{1}{\mu\rho+(1-\mu)}\cdot\pi
-$$
-
-</div>
-
-<div class="seminar-block " style="top:436.02px;" v-click="1">
-
-Screening precision $\rho\geq1$ costs $\mathcal C(\rho)$: &nbsp; $\mathcal C(1)=0,\ \mathcal C^\prime>0,\ \mathcal C^{\prime\prime}>0$.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 11/25. Text and mathematics remain editable. -->
+<!--
+Duration: 65 seconds.
+Speaking schedule: 1:00–2:05. Cumulative: 2:05.
+Source: OR Revision 1/paper_revised.tex, trading_condi, eq:levelfunc,
+lines 160–201 and 490–500.
+CFM means constant function market. Start with the two types of participants:
+LPs deposit reserves, and LTs exchange assets against those reserves according
+to the trading rule. The rule determines the payment for a given trade size.
+Movements along a level set change reserve composition while preserving depth.
+The function varphi expresses reference-asset reserves as a function of risky
+reserves at the given depth. Keep this introduction general: no CPM assumption.
+-->
 
 ---
-layout: seminar
-title: "Issuer: Regulatory Constraint"
+class: discussion paper-talk execution-prices-slide
 ---
 
-# Issuer: Regulatory Constraint
+# Execution prices and marginal price
 
-<div class="seminar-block " style="top:199.68px;">
+<div class="columns">
+<div>
 
-The regulator imposes an upper bound on the rate of illicit trading:
+**Level function** $f(X_t,Y_t)=\kappa^2 \implies X_t=\varphi(Y_t,\kappa).$
 
-</div>
+<br>
 
-<div class="seminar-block sem-eq" style="top:294px;">
+<img class="execution-diagram" src="./images/diagramOR.png" alt="CFM level curves: buying Delta y removes risky reserves and requires a reference-asset payment; selling adds risky reserves and receives a reference-asset payment" />
+
+<br>
 
 $$
-\frac{(1-\mu)\lambda}{\mu\rho+(1-\mu)}\cdot\pi\leq\psi
+\begin{aligned}
+p_t^{\mathrm{buy}}(\Delta y)
+&=\frac{\varphi(Y_t-\Delta y,\kappa)-\varphi(Y_t,\kappa)}{\Delta y},\\[0.6em]
+p_t^{\mathrm{sell}}(\Delta y)
+&=\frac{\varphi(Y_t,\kappa)-\varphi(Y_t+\Delta y,\kappa)}{\Delta y}.
+\end{aligned}
 $$
 
+<br>
+
+<ul class="execution-prices-points">
+<li v-click="1">
+
+LTs also pay a proportional fee $\pi\in(0,1)$ to LPs.
+
+</li>
+</ul>
+</div>
+<ul class="execution-prices-points">
+<li v-click="2">
+
+Marginal price
+
+$$
+\lim_{\Delta y\downarrow0}p_t^{\mathrm{buy}}(\Delta y)
+=\lim_{\Delta y\downarrow0}p_t^{\mathrm{sell}}(\Delta y)
+=-\partial_1\varphi(Y_t,\kappa).
+$$
+
+<br>
+
+</li>
+<li v-click="3">
+
+Assume that the fundamental price follows
+
+$$
+\mathrm dF_t=\sigma F_t\,\mathrm dW_t,\qquad F_0>0.
+$$
+
+<br>
+
+</li>
+<li v-click="3">
+
+
+No arbitrage equates the two prices.
+
+$$
+F_t=-\partial_1\varphi(Y_t,\kappa)
+\quad\Longleftrightarrow\quad Y_t=h(F_t,\kappa).
+$$
+
+</li>
+</ul>
 </div>
 
-<div class="seminar-block " style="top:417.31px;">
-
-where $\psi>0$ is the regulatory stringency parameter.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 12/25. Text and mathematics remain editable. -->
+<!--
+Duration: 130 seconds.
+Speaking schedule: 2:05–4:15. Cumulative: 4:15.
+Source: paper/paper_revised.tex, eq:levelfunc, fig:iso, eq:askprice, eq:bidprice,
+eq: dyn F and eq:arbCEXDEX.
+Use the left plot for a purchase, when the LT removes Delta y units of Y
+and pays Delta x units of X. Use the right plot for a sale, when the LT adds
+Delta y units of Y and receives Delta x units of X.
+On the first click, introduce the fee below the two quoted prices.
+On the second click, both execution prices converge to the marginal price as
+the traded quantity tends to zero. Convexity puts finite buy prices above
+that benchmark and finite sell prices below it.
+On the third click, introduce the fundamental price. The paper assumes arbitrageurs
+align the marginal and fundamental prices. The inverse map h determines risky
+reserves from the fundamental price and depth.
+-->
 
 ---
-layout: seminar
-title: "Issuer Problem"
----
 
-# Issuer Problem
+# LP wealth without hedging
 
-<div class="seminar-block " style="top:160.14px;">
-
-The issuer solves:
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:181.5px;">
+## Dynamics of LP wealth
 
 $$
-(\pi^\star,\rho^\star)=\arg\max_{(\pi,\rho)\in\mathcal S}\ \phi\,L^\star(\pi)-\mathcal C(\rho)
+\begin{aligned}
+\underbrace{\Pi_t \, dt}_\text{fee revenue} + \underbrace{\mathrm d(X_t+Y_tF_t)}_\text{value of reserves}
+={}\underbrace{\Pi_t \, dt}_\text{fee revenue} +\underbrace{Y_t\,\mathrm dF_t}_{\text{inventory exposure}}-\underbrace{\tfrac12
+\partial_{11}\varphi(h(F_t,\kappa),\kappa)
+\big(\partial_1h(F_t,\kappa)\big)^2\,\mathrm d[F]_t}_{\text{convexity cost}}.
+\end{aligned}
 $$
 
-</div>
+<div class="prop-box">
 
-<div class="seminar-block sem-bullet" style="top:282.52px;left:108.39px;right:auto;width:831.61px;">
-
-$\phi>0$: fee rate on assets under management
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:314.66px;left:108.39px;right:auto;width:831.61px;">
-
-$L^\star(\pi)$: endogenous equilibrium AUM (determined by investors)
+**Literature**: 
+- profitability assessed assuming the risk of DEX positions can be replicated without friction
+- Liquidity is exogenous
 
 </div>
 
-<div class="seminar-block " style="top:384.61px;">
+<br>
 
-Issuer has access to an outside option $\underline U>0$.
+<v-click :at="1">
+
+<div class="prop-box">
+
+**Contribution**:
+- Endogenous liquidity and costly hedging
+- hedging not frictionless $\implies$ LPs anticipate  costs $\implies$ **liquidity supply becomes the main risk management instrument**
 
 </div>
 
-<!-- Source: files/seminar.pdf; numbered slide 13/25. Text and mathematics remain editable. -->
+</v-click>
+
+<!--
+Duration: 65 seconds.
+Speaking schedule: 4:15–5:20. Cumulative: 5:20.
+Source: OR Revision 1/paper_revised.tex, eq:PL, eq:wealth DEX,
+lines 66, 336–344 and 424–432.
+The displayed equation is the paper's exact reserve-value dynamics before fees
+and without a CEX hedge. The inventory term is exposure to fundamental price
+movements. The second term is the predictable adverse-selection loss as
+arbitrageurs adjust the pool's reserves along the convex trading curve.
+Fee income is added separately. This avoids identifying the expected fee rate
+with the realised stochastic fee arrivals introduced later in the model.
+The literature's frictionless-replication assumption concerns inventory risk;
+hedging inventory exposure does not remove LVR. This motivates the next slide.
+-->
 
 ---
-layout: seminar
-title: "Traders"
+section: Model
 ---
 
-# Traders
+# Model: a three-stage game in a CFM
 
-<div class="seminar-block " style="top:144.66px;">
-
-A trader who passes screening selects optimal trade size $V\geq0$:
-
+<div class="stage-flow">
+<div><strong>Stage one</strong><br>N LPs commit liquidity over [0,T]<br><br><span>Depth κ</span></div>
+<span>→</span>
+<div><strong>Stage two</strong><br>LPs set a hedging strategy in CEX<br><br><span>Strategy ν</span></div>
+<span>→</span>
+<div><strong>Stage three</strong><br>Price-sensitive liquidity taking <br><br><span>Trade size δ</span></div>
 </div>
 
-<div class="seminar-block sem-eq" style="top:190.5px;">
+<!--
+Duration: 45 seconds.
+Speaking schedule: 5:20–6:05. Cumulative: 6:05.
+Source: paper/paper_revised_1.tex, sec:DEXs.
+The model is introduced for a general CFM. In stage one, the number of entrants
+determines aggregate depth.
+The three stages describe strategic dependence, rather than consecutive
+calendar intervals. We introduce their problems in order and then solve them
+in reverse order. CEX liquidity and fundamentals are taken as given.
+-->
+
+---
+
+# Stage one: competition and free entry
+
+- $N$ identical LPs compete to supply liquidity, each with fixed initial wealth $x_0$.
+- Entry is free
+- Outside investment option earns a risk-free net return $R$ over $[0,T]$.
+- Each LP's return depends on how many LPs participate.
+- Let $\mathcal V[N]/x_0$ be each LP's utility, per dollar, when $N$ LPs compete
+
+<v-click :at="1">
+
+<div class="prop-box">
+
+**Free-entry condition**
 
 $$
-V^\star(L)=\arg\max_{V\geq0}\ \Pi(V)-\kappa\!\left(\frac VL\right)V-\gamma V
+\frac{\mathcal V[N^\star]}{x_0}\ge R >
+\frac{\mathcal V[N^\star+1]}{x_0}
 $$
 
 </div>
 
-<div class="seminar-block " style="top:292.53px;">
 
-where:
+</v-click>
 
-</div>
-
-<div class="seminar-block sem-bullet" style="top:319.71px;left:108.39px;right:auto;width:831.61px;">
-
-$\Pi(V)$: trading payoff with $\Pi^\prime>0$, $\Pi^{\prime\prime}<0$, $\lim\limits_{V\to0^+}\Pi^\prime(V)=+\infty$
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:364px;left:108.39px;right:auto;width:831.61px;">
-
-$\kappa(V/L)$: cost per unit traded, paid to liquidity providers
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:399.43px;left:108.39px;right:auto;width:831.61px;">
-
-$\gamma\geq0$: value extraction per unit traded (e.g., sandwich attacks)
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 14/25. Text and mathematics remain editable. -->
+<!--
+Duration: 40 seconds.
+Speaking schedule: 6:05–6:45. Cumulative: 6:45.
+Source: paper/paper_revised_1.tex, sec:model-stage-one and eq:CFM:entry:individual.
+Each entrant deposits the same reserves. The number of entrants sets aggregate
+depth, and the combined CEX trades affect per-LP hedging costs. At N-star each
+LP earns at least the outside return. With one more entrant, the per-LP return
+falls below R.
+-->
 
 ---
-layout: seminar
-title: "Investors"
+class: discussion paper-talk stage-one-slide
 ---
 
-# Investors
+# Stage two: costly trading in the CEX
 
-<div class="seminar-block " style="top:159.91px;">
-
-Net return from liquidity provision given liquidity $L>0$:
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:201.5px;">
+- For a general CFM, the trading function determines reserves:
 
 $$
-r(L)=\frac{\lambda\pi\cdot\kappa(V^\star(L)/L)\cdot V^\star(L)}{L}-\delta-\phi
+f(X_t,Y_t)=\kappa^2,\qquad
+X_t=\varphi(Y_t,\kappa),\qquad Y_t=h(F_t,\kappa).
 $$
 
-</div>
+<v-click :at="1">
 
-<div class="seminar-block sem-bullet" style="top:307.16px;left:108.39px;right:auto;width:831.61px;">
-
-First term: revenue from accepted traders
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:342.59px;left:108.39px;right:auto;width:831.61px;">
-
-$\delta\geq0$: adverse-selection cost per unit liquidity
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:378.63px;left:108.39px;right:auto;width:831.61px;">
-
-$\phi$: fees paid to issuer per unit AUM
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 15/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Investor Equilibrium"
-clicks: 1
----
-
-# Investor Equilibrium
-
-<div class="seminar-block " style="top:113.62px;">
-
-Investors require risk premium $\xi>0$ to hold the tokenized asset.
-
-</div>
-
-<div class="seminar-block " style="top:161.28px;">
-
-Investors optimally supply all holdings as liquidity.
-
-</div>
-
-<div class="seminar-block " style="top:217.59px;">
-
-Equilibrium holdings $L^\star(\pi)$ therefore satisfy:
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:265.5px;">
+- For each LP $i\in\{1,\dots,N\}$, the reserves are
 
 $$
-r(L^\star(\pi))=\xi
+y_t=\frac{h(F_t,\kappa)}{N}\qquad
+x_t=\frac{\varphi(Y_t,\kappa)}{N}.
 $$
 
-</div>
+</v-click>
 
-<div class="seminar-block " style="top:345.47px;" v-click="1">
+<v-click :at="2">
 
-More explicitly:
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:389px;" v-click="1">
+- LP $i$ trades at speed $\nu$ in the CEX
 
 $$
-\frac{\lambda\pi\cdot\kappa\!\left(V^\star(L^\star(\pi))/L^\star(\pi)\right)\cdot V^\star(L^\star(\pi))}{L^\star(\pi)}-\delta-\phi=\xi
+q_t^\star=q_0+\int_0^t\nu_s^\star\,\mathrm ds,
+\qquad q_0=-y_0.
 $$
 
-</div>
+</v-click>
 
-<!-- Source: files/seminar.pdf; numbered slide 16/25. Text and mathematics remain editable. -->
+<v-click :at="3">
 
----
-layout: seminar
-title: "Equilibrium"
----
+- For LP $i$, let $u_t$ be the combined trading rate of the other LPs. LPs trade simultaneously $\implies$ execution price for LP $i$
 
-# Equilibrium
+$$F_t+\eta(u_t+\nu_t)$$
 
-<div class="seminar-block " style="top:111.42px;left:61.25px;right:auto;width:857.5px;">
+</v-click>
 
-**Definition.** An equilibrium consists of $V^\star:\mathbb R_{++}\to\mathbb R_+$, $L^\star:(0,1]\to\mathbb R_{++}$, and (if<br>the issuer issues the token) policy $(\pi^\star,\rho^\star)\in\mathcal S$ such that:
+<v-click :at="4">
 
-</div>
-
-<div class="seminar-block sem-accent" style="top:212.2px;left:61.25px;right:auto;width:35px;text-align:right;">
-
-(i)
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:212.2px;left:108.39px;right:auto;width:780px;">
-
-Optimal Trading:
-
-</div>
-
-<div class="seminar-block " style="top:241.48px;left:108.39px;right:auto;width:800px;">
-
-For all $L\in\mathbb R_{++}$, $V^\star(L)$ solves the trader’s problem.
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:289.46px;left:61.25px;right:auto;width:35px;text-align:right;">
-
-(ii)
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:289.46px;left:108.39px;right:auto;width:780px;">
-
-Optimal Liquidity Provision:
-
-</div>
-
-<div class="seminar-block " style="top:318.74px;left:108.39px;right:auto;width:800px;">
-
-For all $\pi\in(0,1]$, $L^\star(\pi)$ satisfies $r(L^\star(\pi))=\xi$.
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:366.72px;left:61.25px;right:auto;width:35px;text-align:right;">
-
-(iii)
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:366.72px;left:108.39px;right:auto;width:780px;">
-
-Optimal Issuer Policy:
-
-</div>
-
-<div class="seminar-block " style="top:396px;left:108.39px;right:auto;width:810px;">
-
-If $\sup_{(\pi,\rho)\in\mathcal S}\big[\phi L^\star(\pi)-\mathcal C(\rho)\big]>\underline U$, then the issuer issues the token and $(\pi^\star,\rho^\star)$<br>solves the issuer’s problem.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 17/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Trader and Investor Equilibrium"
----
-
-# Trader and Investor Equilibrium
-
-<div class="seminar-block " style="top:125.23px;">
-
-**Proposition.** <span class="sem-accent">Unique Subgame Equilibrium</span>
-
-</div>
-
-<div class="seminar-block " style="top:166.76px;">
-
-For any $\pi\in(0,1]$, there exists a unique $(V^\star(\pi),L^\star(\pi))\in\mathbb R_{++}^2$ satisfying conditions<br>(i) and (ii):
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:240.5px;">
+- CEX cash evolves as
 
 $$
-\begin{aligned}V^\star(\pi)&=(\Pi^\prime)^{-1}\!\big(\kappa(z(\pi))+z(\pi)\,\kappa^\prime(z(\pi))+\gamma\big)\\[0.8em]L^\star(\pi)&=V^\star(\pi)\,/\,z(\pi)\end{aligned}
+\mathrm d\widetilde x_t^\nu=-\bigl(F_t+\eta(u_t+\nu_t)\bigr)\nu_t\,\mathrm dt,
+\qquad\widetilde x_0=0.
+$$
+
+</v-click>
+
+
+<!--
+Duration: 65 seconds.
+Speaking schedule: 6:45–7:50. Cumulative: 7:50.
+Source: paper/paper_revised_1.tex, trading_condi, eq:levelfunc, eq:arbCEXDEX,
+eq:LP:reserves and eqn:valuefn no transient (K).
+The level function gives reference-asset reserves. The inverse marginal-price
+map h gives risky-asset reserves. Each LP holds 1/N of the resulting reserves.
+The initial combined wealth is x_0 because q_0 offsets y_0 and initial CEX
+cash is zero. Lowercase q denotes the focal LP's CEX inventory, written Q in
+the paper. Pi(F_t,kappa) is the pool's expected fee rate, of which each LP
+earns 1/N. In symmetric equilibrium the other LPs trade at (N-1) times nu-star,
+so the total trading rate entering the execution price is N times nu-star.
+The two penalties account for residual inventory risk after hedging.
+-->
+
+---
+
+# Stage two: costly trading in the CEX
+
+- Residual net inventory exposure: $q_t^\nu+y_t$.
+- Expected risk-adjusted PnL per LP when all LPs use the equilibrium CEX trading rate $\nu_t^\star$
+
+$$
+\begin{aligned}
+\mathcal V[N]=\mathbb E\Bigg[{}&
+\underbrace{\frac1N\int_0^T\Pi(F_t,\kappa)\,\mathrm dt
++x_T+y_TF_T}_{\text{DEX wealth and fee share}}
++\underbrace{q_T^\star F_T
+-\int_0^T(F_t+N\eta\nu_t^\star)\nu_t^\star\,\mathrm dt}_{\text{CEX wealth}}-\underbrace{x_0}_\text{initial wealth} \\&-\underbrace{\frac\phi2\int_0^T(q_t^\star+y_t)^2\,\mathrm dt}_{\text{running penalty}}
+-\underbrace{\frac\alpha2(q_T^\star+y_T)^2}_{\text{terminal penalty}}\Bigg].
+\end{aligned}
+$$
+
+- $\phi>0$ and $\alpha\ge0$ govern running and terminal inventory aversion.  Perfect replication requires $q_t^\nu=-y_t$.
+- Risk aversion encourages replication, execution costs discourage replication
+
+
+
+---
+class: discussion paper-talk numerical-slide
+---
+
+# Stage two: weak and strong hedging
+
+
+<figure>
+<img class="wide-chart" src="./images/CFM_paths.png" alt="For one LP, the hedge follows the same reserve path more closely in the right panel with stronger running risk aversion." />
+</figure>
+
+Left: $\phi=0.5$ ($\psi=5$). Right: $\phi=200$. For one LP, $\psi=\sqrt{\phi/(2\eta)}$.
+
+<br>
+
+Higher $\phi$ makes the CEX hedge track changes in DEX reserves more closely.
+
+
+
+<!--
+Duration: 45 seconds.
+Speaking schedule: 10:55–11:40. Cumulative: 11:40.
+Source: paper/paper_revised_1.tex, fig:paths.
+At N=1 the marginal cost coefficient is 2 eta. The left panel uses phi=0.5
+and psi=5. The right panel uses phi=200 and psi=100. Normalising by initial
+reserves removes the scale of the pool. Both panels have F_0=T=1, sigma=0.2,
+gamma=0.05, eta=0.01, alpha=1 and R=0.02.
+-->
+---
+class: discussion paper-talk objective-slide
+---
+
+# Stage two: the LP's control problem
+
+- Step 1: LP $i$ chooses $\nu$ as a best response to the other LPs' trading rate $u$.
+
+$$
+\begin{aligned}
+\sup_{\nu\in\mathcal A_2}\;\mathbb E\Bigg[
+&\underbrace{q_T^\nu F_T
+-\int_0^T\bigl(F_t+\eta(u_t+\nu_t)\bigr)\nu_t\,\mathrm dt}_{\text{terminal CEX wealth}}\\[0.3em]
+&-\underbrace{\frac\phi2\int_0^T(q_t^\nu+y_t)^2\,\mathrm dt}_{\text{running inventory penalty}}
+-\underbrace{\frac\alpha2(q_T^\nu+y_T)^2}_{\text{terminal inventory penalty}}
+\Bigg].
+\end{aligned}
+$$
+
+<br>
+
+$\nu\in\mathcal A_2$: progressively measurable, $\mathbb E\int_0^T|\nu_t|^2\,\mathrm dt<\infty$
+
+<br>
+
+- Step 2: We look for a symmetric equilibrium
+$$
+u_t = (N-1)\nu_t^\star
+$$
+
+<!--
+Duration: 110 seconds.
+Speaking schedule: 9:05–10:55. Cumulative: 10:55.
+Source: paper/paper_revised_1.tex, eqn:criterion and eqn:criterion2 (P).
+For fixed N, depth and the DEX fee share are independent of LP i's CEX
+control. The best-response problem keeps u fixed. Symmetry is imposed after
+the best response, when each of the other N-1 LPs also uses the equilibrium
+strategy. The penalties measure deviations from a fully offset inventory.
+-->
+
+
+---
+
+# Stage three: price-sensitive liquidity takers
+
+- Execution prices for an order of size $\delta>0$, including the fee $\pi F_t$ per unit.
+
+<div class="stage-three-prices">
+
+**Buy price**
+
+$$
+\frac{\varphi(Y_t-\delta,\kappa)-\varphi(Y_t,\kappa)+\pi\delta F_t}{\delta}
+$$
+
+<div v-click="1">
+
+$$
+\approx F_t+\pi F_t+\tfrac12\delta\,\partial_{11}\varphi(Y_t,\kappa)
 $$
 
 </div>
 
-<div class="seminar-block " style="top:350.6px;">
+**Sell price**
+
+$$
+\frac{\varphi(Y_t,\kappa)-\varphi(Y_t+\delta,\kappa)-\pi\delta F_t}{\delta}
+$$
+
+<div v-click="1">
+
+$$
+\approx F_t-\pi F_t-\tfrac12\delta\,\partial_{11}\varphi(Y_t,\kappa)
+$$
+
+</div>
+</div>
+
+<v-click :at="2">
+
+- Higher liquidity depth reduces convexity and execution costs.
+
+</v-click>
+
+<!--
+Duration: 40 seconds.
+Speaking schedule: 11:40–12:20. Cumulative: 12:20.
+Source: paper/paper_revised_1.tex, eq:askprice with fee, eq:askpricefee,
+and eq:bidpricefee.
+Start stage three with the prices faced by a liquidity taker. The exact
+buy price adds the fee to the reserve payment, and the exact sell price deducts
+the fee from the reserve proceeds. Both are per unit.
+On the first click, expand the reserve payments to second order in delta and
+divide by delta. Arbitrage makes the first-order reserve term equal to F_t per
+unit. Use the second click to highlight how deeper liquidity reduces the
+curvature term and the resulting execution cost.
+-->
+
+---
+class: discussion paper-talk math-dense
+---
+
+# Stage three: price-sensitive liquidity takers
+
+- Noise LTs arrive according to a Poisson process $N_t$ with intensity $\lambda$
+- Private utility per unit: $F_t(1+V)$
+- Liquidity need $V$: unrelated to fundamentals, independent and symmetric
+- $v=\mathbb E[|V|]$
+
+<v-click :at="1">
+
+- Given the CFM's execution costs, an LT chooses the trade size $\delta$
+
+$$
+\max_{\delta\ge0}
+\left\{\underbrace{\delta(|V|-\pi)F_t}_{\text{utility net of fee}}
+-\underbrace{\tfrac12\delta^2\partial_{11}\varphi(Y_t,\kappa)}_{\text{execution cost}}\right\}.
+$$
+
+- The pool's expected fee rate is $\Pi(F_t,\kappa)$.
+
+$$
+\mathbb E[\Pi_T]
+=\mathbb E\!\left[\int_0^T\pi\delta_t^\star F_t\,\mathrm dN_t\right]
+=\mathbb E\!\left[\int_0^T\Pi(F_t,\kappa)\,\mathrm dt\right].
+$$
+
+Deeper liquidity raises pool fee revenue. Each LP receives $\Pi_T/N$.
+
+</v-click>
+
+<!--
+Duration: 95 seconds.
+Speaking schedule: 12:20–13:55. Cumulative: 13:55.
+Source: paper/paper_revised_1.tex, eqn:criterionLT and eq:Pi.
+The displayed objective uses the curvature of the general CFM level function.
+Pi_T is cumulative pool fee revenue. Pi(F_t,kappa) is the conditional expected
+fee rate, obtained by compensating Poisson arrivals.
+V is a liquidity need unrelated to fundamentals, not the LP's private-information
+signal. Its symmetry implies equal expected numbers of buyers and sellers.
+The lower bound on |V| makes the optimal trade size nonnegative.
+The model uses the expected fee share when evaluating the return in stage one.
+-->
+
+---
+section: Solution
+---
+
+# Solution: constant-product markets
+
+The paper derives the hedging and entry results for general CFMs. Here we specialise to constant-product markets (CPMs).
+
+$$
+\begin{aligned}
+f(X,Y)&=XY, &\varphi(Y,\kappa)&=\frac{\kappa^2}{Y},\\[0.6em]
+F_t=-\partial_1\varphi(Y_t,\kappa)
+&=\frac{\kappa^2}{Y_t^2}, &
+\partial_{11}\varphi(Y_t,\kappa)
+&=\frac{2\kappa^2}{Y_t^3}=\frac{2F_t^{3/2}}{\kappa}.
+\end{aligned}
+$$
+
+$$
+Y_t=\frac{\kappa}{\sqrt{F_t}},\qquad
+X_t=\kappa\sqrt{F_t},\qquad
+\kappa=\frac{Nx_0}{\sqrt{F_0}}.
+$$
+
+<!--
+Duration: 35 seconds.
+Speaking schedule: 13:55–14:30. Cumulative: 14:30.
+Source: paper/paper_revised_1.tex, sec:modelsolution, sec:cpms and eq:uniswap2.
+The general model uses the level function and the inverse marginal price.
+The constant-product formulas make the trading volumes and entry condition
+explicit. At time zero aggregate reference reserves are Nx_0.
+-->
+
+---
+
+# Stage three: trading volumes and fee revenue
+
+- With CPM curvature, the LT's optimal trade size and the pool's expected fee rate are
+
+$$
+\delta_t^\star=\frac{\kappa(|V|-\pi)}{2\sqrt{F_t}},\qquad
+\Pi(F_t,\kappa)=\gamma\kappa\sqrt{F_t},\qquad
+\gamma=\frac{\lambda\pi(v-\pi)}{2}.
+$$
+
+- Deeper liquidity raises trade size and pool fee revenue.
+- The expected fee rate per LP
+
+$$
+\frac{\Pi(F_t,\kappa)}{N}=\gamma x_0\sqrt{\frac{F_t}{F_0}}.
+$$
+
+
+<!--
+Duration: 55 seconds.
+Speaking schedule: 14:30–15:25. Cumulative: 15:25.
+Source: paper/paper_revised_1.tex, eqn:criterionLT, eq:deltastar, eq:Pi CPM
+and eq:gamma def.
+Substitute the CPM curvature into the LT's first-order condition. Compensating
+the Poisson arrivals gives the pool's fee rate. With fixed wealth per LP, the
+increase in pool fees as N rises offsets the smaller share of fees each LP receives.
+-->
+
+---
+
+# Stage two: best response to other LPs
+
+- For fixed $u$, set $r_t=\nu_t^u+\tfrac12 u_t$ and $y_t=h(F_t,\kappa)/N$.
+
+$$
+\left\{
+\begin{aligned}
+\mathrm dq_t^u&=\bigl(r_t-\tfrac12u_t\bigr)\,\mathrm dt,
+&q_0^u&=-y_0,\\[0.4em]
+\mathrm dr_t&=\frac{\phi}{2\eta}(q_t^u+y_t)\,\mathrm dt+\mathrm dM_t,
+&r_T&=-\frac{\alpha}{2\eta}(q_T^u+y_T).
+\end{aligned}
+\right.
+$$
+
+$M$ is a square-integrable martingale.
+
+<v-click :at="1">
+
+- The affine ansatz $r_t=P(t)q_t^u+\ell_t$ gives a Riccati equation and a linear BSDE.
+
+$$
+\begin{aligned}
+\mathrm dP(t)&=\left(\frac{\phi}{2\eta}-P(t)^2\right)\mathrm dt,
+&P(T)&=-\frac{\alpha}{2\eta},\\[0.4em]
+\mathrm d\ell_t&=\left[-P(t)\ell_t+\frac{\phi}{2\eta}y_t
++\tfrac12P(t)u_t\right]\mathrm dt+\mathrm dM_t,
+&\ell_T&=-\frac{\alpha}{2\eta}y_T.
+\end{aligned}
+$$
+
+</v-click>
+
+<!--
+Duration: 75 seconds.
+Speaking schedule: 15:25–16:40. Cumulative: 16:40.
+Source: paper/paper_revised_1.tex, eqn:criterion2 (P), eq:FBSDE no transient,
+eqn:dp and eqn:dell, adapted to a fixed rate u of the other LPs.
+The backward process r is the marginal execution cost divided by 2 eta.
+The FBSDE uses its semimartingale representative and applies when u is
+progressively measurable and square-integrable. The variation holds u fixed.
+On the click, matching coefficients in the affine ansatz gives the Riccati
+equation and the linear BSDE. The best-response rate is r minus u/2. The next
+slide imposes symmetry, which changes the coefficient in the common Riccati equation.
+-->
+
+---
+
+# Stage two: symmetric risk offsetting
+
+- In symmetric equilibrium each LP trades at the same rate $\nu_t^\star$.
+
+$$
+u_t=(N-1)\nu_t^\star,\qquad
+u_t+\nu_t^\star=N\nu_t^\star,\qquad
+\eta(2\nu_t^\star+u_t)=\underbrace{(N+1)\eta}_{b_N}\nu_t^\star.
+$$
+
+<v-click :at="1">
+
+**Common hedging strategy**
+
+$$
+\nu_t^\star=P(t)q_t^\star
+-\frac{1}{b_N}\mathbb E\!\left[
+\phi\int_t^T\widetilde P(t,s)y_s\,\mathrm ds
++\alpha\widetilde P(t,T)y_T\,\middle|\,\mathcal F_t
+\right],
+\qquad y_s=\frac{\kappa}{N\sqrt{F_s}}.
+$$
+
+$$
+\begin{gathered}
+P(t)=\frac{g'(t)}{g(t)},\qquad
+\widetilde P(t,s)=\frac{g(s)}{g(t)},\qquad
+\psi=\sqrt{\frac{\phi}{b_N}},\\[0.4em]
+g(t)=\cosh\!\big(\psi(T-t)\big)
++\frac{\alpha}{b_N\psi}\sinh\!\big(\psi(T-t)\big).
+\end{gathered}
+$$
+
+</v-click>
+
+<!--
+Duration: 80 seconds.
+Speaking schedule: 16:40–18:00. Cumulative: 18:00.
+Source: paper/paper_revised_1.tex, prop:notrasient, eq:nugeneral2, eq:solP no transient
+and proposition strict concavity no transient.
+Impose the common rate after taking LP i's best response with u fixed.
+The total rate determines the execution price, and the marginal rate term in
+the first-order condition becomes (N+1) eta times the common rate. With b_N
+in that equation, the affine ansatz yields the Riccati equation P' = phi/b_N
+minus P squared, with P(T) = -alpha/b_N. The expectation term makes the
+strategy forward-looking. The paper proves uniqueness for fixed N.
+-->
+
+---
+class: discussion paper-talk math-dense
+---
+
+# Stage one: equilibrium entry
+
+- Per-LP risk-adjusted return:
+
+$$
+\frac{\mathcal V[N]}{x_0}
+=\underbrace{\left(\gamma-\frac{\sigma^2}{4}\right)\frac{M(\sigma)}{\sqrt{F_0}}}_{\text{fees less losses to arbitrage}}
+-\underbrace{\frac{x_0}{F_0}a(N)}_{\text{CEX costs and inventory penalties}}.
+$$
 
 where
 
-</div>
+$$
+\begin{gathered}
+M(\sigma)=\int_0^T\mathbb E[\sqrt{F_t}]\,\mathrm dt,\qquad
+C_t^\nu=\frac{N}{\kappa}\nu_t^\star,\qquad
+E_t=\frac{N}{\kappa}(q_t^\star+y_t),\\[0.4em]
+a(N)=\mathbb E\!\left[\int_0^T\left(N\eta(C_t^\nu)^2
++\frac{\phi}{2}E_t^2\right)\,\mathrm dt+\frac{\alpha}{2}E_T^2\right].
+\end{gathered}
+$$
 
-<div class="seminar-block sem-eq" style="top:367.5px;">
+
+<v-click :at="1">
+
+<div class="prop-box">
+
+- The return strictly decreases with $N$. Free entry pins down the number of LPs and the resulting depth.
 
 $$
-\eta(z):=\kappa(z)\cdot z,\qquad z(\pi):=\eta^{-1}\!\left(\frac{\xi+\delta+\phi}{\lambda\pi}\right)
-$$
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 18/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Equilibrium Existence"
----
-
-# Equilibrium Existence
-
-<div class="seminar-block " style="top:178.27px;">
-
-**Proposition.** An equilibrium exists. Specifically:
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:263px;left:61.25px;right:auto;width:35px;text-align:right;">
-
-(i)
-
-</div>
-
-<div class="seminar-block " style="top:263px;left:108.39px;right:auto;width:810px;">
-
-The issuer’s optimal issuance decision is well-defined.
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:329.36px;left:61.25px;right:auto;width:35px;text-align:right;">
-
-(ii)
-
-</div>
-
-<div class="seminar-block " style="top:329.36px;left:108.39px;right:auto;width:831.61px;white-space:nowrap;">
-
-If the issuer issues the token, there exists $(\pi^\star,\rho^\star)\in\mathcal S$ solving the issuer’s problem.
-
-</div>
-
-<div class="seminar-block sem-accent" style="top:395.72px;left:61.25px;right:auto;width:35px;text-align:right;">
-
-(iii)
-
-</div>
-
-<div class="seminar-block " style="top:395.72px;left:108.39px;right:auto;width:810px;">
-
-Equilibrium trading volume and investment are $V^\star(\pi^\star)$ and $L^\star(\pi^\star)$.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 19/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Main Result: Stringent Regulation Renders Tokenization Non-Viable"
----
-
-# Main Result: Stringent Regulation Renders Tokenization Non-Viable
-
-<div class="seminar-block " style="top:174.72px;">
-
-**Proposition.** There is a threshold $\psi^\star\in(0,\psi_0)$ such that no equilibrium involves<br>tokenization whenever $\psi<\psi^\star$.
-
-</div>
-
-<div class="sem-box sem-blue" style="left:128.62px;top:295.81px;width:722.76px;height:73.5px;font-size:23.57px;">
-
-Sufficiently stringent regulation renders tokenization non-viable.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 20/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Main Result: Economic Channel"
-clicks: 4
----
-
-# Main Result: Economic Channel
-
-<div class="seminar-block " style="top:94.66px;">
-
-The issuer tokenizes only if
-
-</div>
-
-<div class="seminar-block sem-eq" style="top:139px;">
-
-$$
-\max_{(\pi,\rho)\in\mathcal S}\Big[\underbrace{\phi\,L^\star(\pi)}_{\textsf{revenue}}-\underbrace{\mathcal C(\rho)}_{\textsf{screening cost}}\Big]>\underline U
+\frac{\mathcal V[N^\star]}{x_0}\ge R >
+\frac{\mathcal V[N^\star+1]}{x_0},\qquad
+\kappa^\star=\frac{N^\star x_0}{\sqrt{F_0}}.
 $$
 
 </div>
 
-<div class="seminar-block " style="top:234.2px;" v-click="1">
-
-**Proposition.** Tighter regulation forces a lower acceptance rate: $\psi\downarrow\implies\pi^\star(\psi)\downarrow$.
-
-</div>
-
-<div class="seminar-block sem-small sem-muted" style="top:265.08px;" v-click="1">
-
-(Convex screening costs bound screening precision.)
-
-</div>
-
-<div class="seminar-block " style="top:317.26px;" v-click="2">
-
-**Proposition.** A lower acceptance rate reduces trading revenue and onchain investment: $\pi\downarrow\implies T^\star(\pi)\downarrow\quad L^\star\downarrow(\pi)$.
-
-</div>
-
-
-
-<div class="seminar-block " style="top:424.09px;left:67.8px;right:auto;width:851px;" v-click="3">
-
-$\implies$ For sufficiently tight regulation, revenue $\phi\,L^\star(\pi^\star(\psi))$ falls below $\underline U$.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 21/25. Text and mathematics remain editable. -->
+</v-click>
 
 <!--
-  ---
-layout: seminar
-title: "Main Result: Economic Channel (Continued)"
-clicks: 4
-  ---
+Duration: 110 seconds.
+Speaking schedule: 19:25–21:15. Cumulative: 21:15.
+Source: paper/paper_revised_1.tex, prop:liq no hedge, eq:CPM:individual-return
+eq:CPM:comparative-coefficients and eq:CPM:entry-zero-signal.
+The fee and arbitrage-loss terms per LP do not depend on N, because each LP's
+initial reserves are fixed. On the first click, normalise by the depth per LP.
+The factor in front of a(N) is (kappa/N)^2 divided by x_0, equal to x_0/F_0.
+In a CPM the scaled exposure E_t equals F_t to the power -1/2 minus F_0 to the
+power -1/2 plus the integral of C^nu up to t. The cost coefficient a(N) strictly
+rises toward the cost of keeping the initial hedge fixed. On the second click,
+give the entry condition. A finite positive equilibrium exists precisely when
+the first LP clears R and the limiting return is below R, and the crossing is
+unique.
+-->
 
-# Main Result: Economic Channel (Continued)
+---
+class: discussion paper-talk numerical-slide
+---
 
-<svg class="sem-svg" viewBox="0 0 980 551.25" aria-hidden="true">
-<defs><marker id="mechanism-arrow" viewBox="0 0 8 6" refX="8" refY="3" markerWidth="8" markerHeight="6" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#64748b" /></marker></defs>
-<path v-click="1" d="M490 152.91 V179.5" stroke="#64748b" stroke-width=".86" marker-end="url(#mechanism-arrow)" />
-<path v-click="2" d="M490 234.62 V261.21" stroke="#64748b" stroke-width=".86" marker-end="url(#mechanism-arrow)" />
-<path v-click="3" d="M490 316.34 V342.92" stroke="#64748b" stroke-width=".86" marker-end="url(#mechanism-arrow)" />
-<path v-click="4" d="M490 398.05 V424.63" stroke="#64748b" stroke-width=".86" marker-end="url(#mechanism-arrow)" />
+# Comparative statics: volatility and liquidity demand
+
+<figure>
+<img class="pair-chart" src="./images/CFM_liquidity_demand.png" alt="Earlier continuous-depth model plots for volatility and profitability of liquidity demand." />
+<figcaption>Earlier continuous-depth illustration</figcaption>
+</figure>
+
+- $N^\star$ and $\kappa^\star$ are nonincreasing in volatility $\sigma$.
+- $N^\star$ and $\kappa^\star$ are nondecreasing in profitability of liquidity demand $\gamma$.
+
+<!--
+Duration: 90 seconds.
+Speaking schedule: 21:15–22:45. Cumulative: 22:45.
+Source for the results: paper/paper_revised_1.tex, prop:CPM:breakeven.
+The figure illustrates the earlier continuous-depth model. The bullets give
+the directions of the competition results on the finite positive equilibrium
+domain. The integer number of LPs can stay flat as a parameter changes.
+-->
+
+---
+class: discussion paper-talk numerical-slide
+---
+
+# Liquidity: risk aversion and CEX trading costs
+
+<figure>
+<img class="pair-chart" src="./images/CFM_liquidity_risk.png" alt="Earlier continuous-depth model plots for running risk aversion and CEX trading costs." />
+<figcaption>Earlier continuous-depth illustration</figcaption>
+</figure>
+
+- $N^\star$ and $\kappa^\star$ are nonincreasing in the terminal penalty $\alpha$ and the CEX trading cost $\eta$.
+- A higher running penalty $\phi$ can also reduce entry and depth.
+
+<!--
+Duration: 90 seconds.
+Speaking schedule: 22:45–24:15. Cumulative: 24:15.
+Source for the results: paper/paper_revised_1.tex, prop:CPM:risk-costs.
+The terminal-penalty and trading-cost directions hold on the finite positive
+equilibrium domain. The paper proves the nonincreasing direction for the
+running penalty when alpha is zero. The left plot is from the earlier
+continuous-depth model with alpha=1.
+-->
+
+---
+section: Concentrated liquidity
+---
+
+# Concentrated liquidity
+
+- An LP chooses depth $\tilde\kappa$, active in a price range $(F^\ell,F^u]$.
+
+<img src="./images/diagramCL.png" style="display: block; height: 190px; margin: 0 auto;" />
+
+$$
+\left(x_t+\tilde\kappa\sqrt{F^\ell}\right)
+\left(y_t+\frac{\tilde\kappa}{\sqrt{F^u}}\right)=\tilde\kappa^2,
+\qquad F^\ell<F_t\leq F^u.
+$$
+
+
+- Concentrating raises depth and share of fees
+- Concentrating increases the probability of liquidity becoming inactive
+
+
+
+<!--
+Duration: 60 seconds.
+Speaking schedule: 24:15–25:15. Cumulative: 25:15.
+Source: OR Revision 1/paper_revised.tex:855–888; eq:CL-shifted-invariant; fig:CL:mechanics (915–919).
+Concentrated liquidity markets, such as Uniswap v3, allow LPs to distribute liquidity over chosen price ranges. The boundaries take values in a discrete set of prices called ticks. Each tick interval has its own depth, which determines execution costs for trades within that interval.
+In the interior of the range, the position holds both assets. Below the lower boundary the LP holds asset Y, and above the upper boundary the LP holds asset X.
+Transaction fees are distributed among LPs in proportion to their contribution to the depth in the active interval. After the price leaves the range, fee generation from the position ceases. The paper refers to this exposure as concentration risk.
+-->
+
+---
+class: discussion paper-talk numerical-slide
+---
+
+# Concentration increases payoff curvature
+
+- Effect of concentration
+
+<div class="payoff-comparison">
+<figure>
+<h3>Liquidity concentration</h3>
+<svg viewBox="800 0 630 493" role="img" aria-label="Liquidity concentration diagram from the preceding slide, showing greater depth around the current price">
+<image href="./images/diagramCL.png" x="0" y="0" width="1430" height="493" />
 </svg>
-
-<div class="sem-box sem-node" style="left:251.12px;top:97.79px;width:477.76px;height:55.13px;border-color:#64748b;border-radius:13px;">
-
-$\psi\downarrow$ (tighter regulation)
-
+</figure>
+<figure>
+<h3>Terminal payoff</h3>
+<img src="./images/CL_terminal_payoffs.png" alt="Qualitative terminal reserve payoffs: a more concentrated position has sharper concavity near the initial price and approaches cash plus a short put" />
+</figure>
 </div>
 
-<div class="sem-box sem-node" style="left:251.12px;top:179.5px;width:477.76px;height:55.13px;border-color:#64748b;border-radius:13px;" v-click="1">
-
-$\pi^\star\downarrow$ (fewer admitted traders)
-
-</div>
-
-<div class="sem-box sem-node" style="left:251.12px;top:261.21px;width:477.76px;height:55.13px;border-color:#64748b;border-radius:13px;" v-click="2">
-
-$T^\star\downarrow$ (trading revenue to liquidity providers)
-
-</div>
-
-<div class="sem-box sem-node" style="left:251.12px;top:342.92px;width:477.76px;height:55.13px;border-color:#64748b;border-radius:13px;border-color:#3498db;" v-click="3">
-
-$L^\star\downarrow$ (onchain investment)
-
-</div>
-
-<div class="sem-box sem-node" style="left:251.12px;top:424.63px;width:477.76px;height:55.13px;border-color:#64748b;border-radius:13px;border-color:#b91c1c;" v-click="4">
-
-$\phi\,L^\star<\underline U$ (no issuance)
-
-</div>
-
-<div class="seminar-block sem-label sem-muted" style="top:157.05px;left:498.72px;right:auto;width:300px;" v-click="1">
-
-compliance with the cap
-
-</div>
-
-<div class="seminar-block sem-label sem-muted" style="top:238.76px;left:498.72px;right:auto;width:300px;" v-click="2">
-
-less trading
-
-</div>
-
-<div class="seminar-block sem-label sem-muted" style="top:319.5px;left:498.72px;right:auto;width:300px;" v-click="3">
-
-$L^\star\propto T^\star$
-
-</div>
-
-<div class="seminar-block sem-label sem-muted" style="top:403.86px;left:498.72px;right:auto;width:300px;" v-click="4">
-
-lower issuer revenue
-
-</div>
-
--->
-<!-- Source: files/seminar.pdf; numbered slide 22/25. Text and mathematics remain editable. -->
-
----
-layout: seminar
-title: "Viability Is Heterogeneous"
----
-
-# Viability Is Heterogeneous
-
-<div class="sem-box sem-plain-blue" style="left:91.87px;top:73.48px;width:796.26px;height:110.33px;border-radius:8.6px;">
-
-
-
-</div>
-
-<div class="seminar-block " style="top:87px;left:107.19px;right:auto;width:760px;">
-
-**Proposition.** The threshold $\psi^\star$ below which tokenization is non-viable<br>is weakly increasing in the risk premium $\xi$, adverse selection $\delta$, and value<br>extraction $\gamma$.
-
-</div>
-
-<div class="seminar-block sem-small sem-accent" style="top:241.91px;left:152.46px;right:auto;width:198px;">
-
-**Friction**
-
-</div>
-
-<div class="seminar-block sem-small sem-accent" style="top:241.91px;left:350.07px;right:auto;width:500px;">
-
-**Driven by**
-
-</div>
-
-<div class="seminar-block sem-small" style="top:276.79px;left:152.46px;right:auto;width:198px;">
-
-Adverse selection $\delta$
-
-</div>
-
-<div class="seminar-block sem-small" style="top:276.79px;left:350.06px;right:auto;width:500px;">
-
-The asset’s volatility and the blockchain’s block time
-
-</div>
-
-<div class="seminar-block sem-small" style="top:311.66px;left:152.46px;right:auto;width:198px;">
-
-Value extraction $\gamma$
-
-</div>
-
-<div class="seminar-block sem-small" style="top:311.66px;left:350.06px;right:auto;width:500px;">
-
-The blockchain’s exposure to sandwich attacks
-
-</div>
-
-<div class="seminar-block sem-small" style="top:346.54px;left:152.46px;right:auto;width:198px;">
-
-Risk premium $\xi$
-
-</div>
-
-<div class="seminar-block sem-small" style="top:346.54px;left:350.06px;right:auto;width:500px;">
-
-The blockchain’s smart-contract and settlement risk
-
-</div>
-
-<div class="sem-box sem-orange" style="left:129.95px;top:424.34px;width:720.1px;height:73.5px;font-size:21.53px;">
-
-The same cap can keep tokenization viable for one asset or blockchain<br>and render it non-viable for another.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 23/25. Text and mathematics remain editable. -->
 
 <!--
-  ---
-layout: seminar
-title: "Heterogeneous Viability: Economic Channel"
-  ---
-
-# Heterogeneous Viability: Economic Channel
-
-<div class="seminar-block " style="top:123.02px;">
-
-Each friction lowers onchain investment $L^\star$ at every acceptance rate $\pi$:
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:177.13px;left:108.39px;right:auto;width:831.61px;">
-
-Higher risk premium $\xi$ or adverse selection $\delta$: investors require a higher yield
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:237.36px;left:108.39px;right:auto;width:831.61px;">
-
-Higher value extraction $\gamma$: traders trade less, reducing trading revenue
-
-</div>
-
-<div class="seminar-block " style="top:297.6px;">
-
-Lower onchain investment lowers the issuer’s fee revenue at every level of regulation.
-
-</div>
-
-<div class="sem-box sem-blue" style="left:82.68px;top:379.31px;width:814.64px;height:73.5px;font-size:23.57px;">
-
-Higher frictions require looser regulation to keep tokenization viable.
-
-</div>
-
+Duration: 60 seconds.
+Speaking schedule: 25:15–26:15. Cumulative: 26:15.
+Source: OR Revision 1/paper_revised.tex, eq:CL-single-position,
+eq:CL:reserves, lines 873–901; the two numerical range profiles at 1315–1320.
+New illustration derived from the paper's reserve formulas:
+talks/numerics/concentrated_payoff.py and talks/images/CL_terminal_payoffs.png.
+The left panel reuses the liquidity-profile schematic from the preceding slide,
+cropping the original diagram through an SVG viewBox. The right panel compares
+the two range-position payoffs over terminal prices up to 2. Numerical values
+are retained in this note and the computation; figure labels are qualitative.
+For each range (exp(-w),exp(w)] with w=1 or w=0.1, depth is
+1/(1-exp(-w/2)). Both positions start with x_0=y_0=1 at F_0=1.
+Write W_w(F)=x_w(F)+f y_w(F). The plotted quantity is W_w(F)/2.
+The initial DEX wealth used to normalise this payoff is 2, while initial
+combined DEX and CEX wealth in the model remains X_0=1 after the initial hedge.
+Inside the active range, W_w'(F)=y_w(F) and W_w''(F)=-depth/(2f^(3/2));
+outside the range curvature is zero. W_w and its first derivative are
+continuous at the boundaries. The concentrated position has greater negative
+curvature near F_0; this comparison is local, since it is linear outside its range.
+As w tends to zero, W_w(F)/2 tends to min(f,1)=1-(1-f)^+.
+This is the payoff shape of cash plus a short put, rather than a long put.
+It describes terminal reserves, without path-dependent fee income or CEX trading.
 -->
-<!-- Source: files/seminar.pdf; numbered slide 24/25. Text and mathematics remain editable. -->
 
 ---
-layout: seminar
-title: "Different Outcomes"
+class: discussion paper-talk math-dense
 ---
 
-# Different Outcomes
+# Liquidity profile 
 
-<figure style="position:absolute;top:100px;left:30px;width:450px;margin:0;">
-<figcaption style="margin-bottom:12px;font-size:25.83px;font-weight:700;text-align:center;">Ethereum</figcaption>
-<img src="./images/ethereum_distribution.png" alt="Ethereum tokenized-asset distribution: stablecoins $160 billion, US Treasury debt $6.2 billion, commodities $4.7 billion, and active strategies $1.8 billion" style="display:block;width:100%;height:310px;object-fit:contain;" />
+- Liquidity depends on the range
+
+<div class="liquidity-profile-layout">
+<figure>
+<svg viewBox="800 0 630 493" role="img" aria-label="Liquidity profile with greater depth around the current price, repeated from the preceding slides">
+<image href="./images/diagramCL.png" x="0" y="0" width="1430" height="493" />
+</svg>
 </figure>
+<div>
 
-<figure style="position:absolute;top:100px;left:500px;width:450px;margin:0;">
-<figcaption style="margin-bottom:12px;font-size:25.83px;font-weight:700;text-align:center;">Arbitrum</figcaption>
-<img src="./images/arbitrum_distribution.png" alt="Arbitrum tokenized-asset distribution: stablecoins $4.2 billion, non-US government debt $293.5 million, stocks $189.5 million, active strategies $176.4 million, and private equity $130.5 million" style="display:block;width:100%;height:310px;object-fit:contain;" />
+$$
+\kappa(F)=\sum_{j=1}^{J}\tilde\kappa_j
+\mathbf{1}_{\{F_j^\ell<F\leq F_j^u\}},\qquad f>0.
+$$
+
+<v-click :at="1">
+
+- Active depth is $\kappa(F_t)$; the reserve maps use the entire profile:
+
+$$
+\begin{aligned}
+X_t=X_\kappa(F_t)&=\int_0^{F_t}\frac{\kappa(u)}{2\sqrt{u}}\,du,\\
+Y_t=Y_\kappa(F_t)&=\int_{F_t}^{\infty}\frac{\kappa(u)}{2u^{3/2}}\,du.
+\end{aligned}
+$$
+
+
+
+
+
+</v-click>
+
+</div>
+</div>
+
+<!--
+Duration: 55 seconds.
+Speaking schedule: 26:15–27:10. Cumulative: 27:10.
+Source: OR Revision 1/paper_revised.tex:886–901; eq:CL-step-profile; eq:CL:reserves; backward-induction sequence at 962–966.
+The left panel repeats the liquidity-profile schematic from fig:CL:mechanics
+(915–919); the right panel defines its depth and reserve maps.
+The depth of a tick interval is the sum of the depths of all positions covering that interval. A liquidity taking order that crosses several ticks is executed in successive portions, each using the depth of the corresponding interval.
+For a constant profile kappa(F) = kappa, the reserve representation becomes X_t = kappa sqrt(F_t) and Y_t = kappa / sqrt(F_t), as in the CPM.
+The model considers a deterministic, bounded, measurable profile held fixed over [0,T] (924).
+-->
+
+---
+class: discussion paper-talk math-dense
+---
+
+# Stage three: fees
+
+
+- Fee revenue depends on active depth $\kappa(F_t)$ at the current price
+
+<div class="liquidity-profile-layout">
+<figure>
+<svg viewBox="800 0 630 493" role="img" aria-label="Liquidity concentration diagram with the current price marking the active depth that determines trading volume and fee revenue">
+<image href="./images/diagramCL.png" x="0" y="0" width="1430" height="493" />
+</svg>
 </figure>
+<div>
 
-<div class="seminar-block sem-bullet" style="top:474px;left:108.39px;right:auto;width:831.61px;">
+$$
+\begin{aligned}
+\delta_t^\star&=\frac{\kappa(F_t)}{2\sqrt{F_t}}\big(|V|-\pi\big),\\[0.8em]
+\Pi_t&=\Pi(F_t,\kappa(F_t))=\gamma\kappa(F_t)\sqrt{F_t}.
+\end{aligned}
+$$
 
-Stocks not the best fit for tokenization (issuer risk + asset risk)
+
+- Liquidity profile determines where fee revenue is earned.
 
 </div>
+</div>
 
-<!-- Adapted from slides_old.md, "Different outcomes", using the Ethereum and Arbitrum distribution figures. -->
+
+<!--
+Duration: 60 seconds.
+Speaking schedule: 27:10–28:10. Cumulative: 28:10.
+Source: OR Revision 1/paper_revised.tex:926–927; lem:CL:curvature (968–976), eq:CL:curvature; prop:CL:fees (984–995), eq:CL:fees; 1001.
+The diagram repeats fig:CL:mechanics (915–919). Read active depth kappa(F_t)
+at the marked current price; it determines the trade size and fee rate on the right.
+The stage three optimisation problem remains eqn:criterionLT, with execution costs determined by the local level function in the active interval. The same local execution cost approximation is used.
+The LT balances private utility against the proportional fee and the execution cost generated by local convexity. Substituting local curvature gives the same quadratic optimisation problem as in the CPM.
+At tick boundaries, the identities use derivatives from the chosen active interval. For general profiles the corresponding identities hold almost everywhere at positive active depth.
+At prices with zero active depth, local noise trading volume and fee revenue are set equal to zero.
+Expected cumulative fee revenue is gamma E[integral_0^T kappa(F_t) sqrt(F_t) dt].
+-->
 
 ---
-layout: seminar
-title: "Optimal regulation"
+class: discussion paper-talk math-dense
 ---
 
-# Optimal regulation
+# Stage two: hedging
 
-<div class="seminar-block sem-bullet" style="top:88px;left:108.39px;right:auto;width:831.61px;">
+- Same objective, with $Y_t=Y_\kappa(F_t)$
 
-We adapt the model of **Campello, Cong and Dietrich (2024)**.
+<br>
 
-</div>
+<div class="prop-box">
 
-<div class="seminar-block sem-bullet" style="top:153px;left:108.39px;right:auto;width:831.61px;">
+### Proposition
 
-We assume that greater onchain trading activity, supported by liquidity, accelerates innovation.
+- For each admissible profile, the objective has a unique maximiser:
 
-</div>
+<br>
 
-<div class="seminar-block sem-bullet" style="top:237px;left:108.39px;right:auto;width:831.61px;">
+$$
+\nu_t^{\star,\kappa}=P_\alpha(t)Q_t^{\star,\kappa}+\ell_t[\kappa],
+$$
+<br><br>
 
-**Social benefit:** tokenized markets bring beneficial innovation forward relative to existing blockchain activity.
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:321px;left:108.39px;right:auto;width:831.61px;">
-
-**Social harm:** looser regulation increases illicit trading.
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:376px;left:108.39px;right:auto;width:831.61px;">
-
-The regulator anticipates how each cap affects equilibrium trading.
+$$
+\ell_t[\kappa]=-\frac{1}{2\eta}\mathbb E\!\left[
+\phi\int_t^T\widetilde P_\alpha(t,s)Y_\kappa(F_s)\,ds
++\alpha\widetilde P_\alpha(t,T)Y_\kappa(F_T)
+\;\middle|\;\mathcal F_t\right].
+$$
 
 </div>
 
-<div class="seminar-block sem-bullet" style="top:431px;left:108.39px;right:auto;width:831.61px;">
 
-**Regulator's tradeoff:** balance incremental innovation benefits against illicit-trading harm. Permit tokenization only if net social benefits are sufficient, or illicit finance is sufficiently low.
 
-</div>
-
-<!-- Source: regulation-liquidity.tex, Section 5; Campello, Cong and Dietrich (2024), Regulatory uncertainty and fintech innovation. -->
+<!--
+Duration: 80 seconds.
+Speaking schedule: 28:10–29:30. Cumulative: 29:30.
+Source: OR Revision 1/paper_revised.tex:929–941; eq:CL:criterion; prop:CL:hedging (1006–1032); eq:CL:kernel; eq:CL:control; eq:CL:ell; 1037–1039.
+For the supplied profile, the CEX strategy maximises
+$$
+\mathbb E\!\left[
+Q_T^\nu F_T-\int_0^T(F_t+\eta\nu_t)\nu_t\,dt
+-\frac{\phi}{2}\int_0^T\big(Q_t^\nu+Y_\kappa(F_t)\big)^2\,dt
+-\frac{\alpha}{2}\big(Q_T^\nu+Y_\kappa(F_T)\big)^2
+\right].
+$$
+The running penalty governs exposure throughout the investment, and the terminal penalty governs exposure when liquidity is withdrawn.
+Let psi = sqrt(phi/(2 eta)). The coefficients are defined by
+$$
+g_\alpha(t)=\cosh(\psi(T-t))
++\frac{\alpha}{2\eta\psi}\sinh(\psi(T-t)),\qquad
+P_\alpha(t)=\frac{g_\alpha'(t)}{g_\alpha(t)},\qquad
+\widetilde P_\alpha(s,t)=\frac{g_\alpha(t)}{g_\alpha(s)}.
+$$
+The resulting inventory is
+$$
+Q_t^{\star,\kappa}=-Y_\kappa(F_0)\widetilde P_\alpha(0,t)
++\int_0^t\widetilde P_\alpha(s,t)\ell_s[\kappa]\,ds.
+$$
+The terminal trading rate satisfies nu_T = -alpha (Q_T + Y_kappa(F_T))/(2 eta).
+The replication component targets terminal reserves through the last term in ell. The ratios psi and alpha/(2 eta) govern responses to running and terminal exposure. Setting alpha = 0 recovers the model with a running deviation penalty.
+-->
 
 ---
-layout: seminar
-title: "Literature"
+class: discussion paper-talk math-dense
 ---
 
-# Literature
+# Stage one: equilibrium
 
-<div class="seminar-block" style="top:64px;left:108.39px;right:auto;width:831.61px;display:flex;flex-direction:column;gap:14px;font-size:21.53px;">
+- **Objective**: study how concentration is also a tool for risk management
 
-<div class="sem-bullet" style="position:relative;left:0;right:auto;width:100%;">
-
-**Tens of billions of dollars** of real-world assets have been tokenized.
-<span style="display:block;margin-top:5px;font-size:18.5px;line-height:1.24;">Harvey, Lin, Rabetti and Zhang (2025); Li (2025); Cook (2026); Chemla and Tinn (2026); Luo, Xiong, Li, Kang, Liu, Knottenbelt and Tinn (2026).</span>
-
-</div>
-
-<div class="sem-bullet" style="position:relative;left:0;right:auto;width:100%;">
-
-**Malinova and Park (2026)** caution that whitelisting limits token usability and may hamper market efficiency. Consistent with this, tighter regulation reduces equilibrium liquidity in our model.
-
-</div>
-
-<div class="sem-bullet" style="position:relative;left:0;right:auto;width:100%;">
-
-**Cong, Mayer and Rabetti (2026)** recommend regulation tailored to a token's economic function. Our asset-specific viability thresholds support this recommendation.
-
-</div>
-
-<div class="sem-bullet" style="position:relative;left:0;right:auto;width:100%;">
-
-We provide an **economic channel that can explain the low liquidity** of tokenized assets documented empirically.
-<span style="display:block;margin-top:5px;font-size:18.5px;line-height:1.24;">Laschinger et al. (2024); Leonhard et al. (2026); Ma, Steininger and Yang (2025); Cong et al. (2025); Mafrur (2026).</span>
-
-</div>
-
-<div class="sem-bullet" style="position:relative;left:0;right:auto;width:100%;">
-
-**Capital formation (an SEC mandate):** onchain AUM fees give issuers a source of capital. Investors pay for liquidity benefits, as in closed-end funds (Cherkes, Sagi and Stanton, 2009).
-
-</div>
-
-</div>
-
-<!-- Sources: introduction-revised.tex, tokenization-scale, literature and capital-formation paragraphs; references.bib keys harvey2025tokenized, li2025current, cook2026tokenization, chemla2026digital, luo2026sok, malinova2026tokenized, cong2026tokenizing, laschinger2024liquidity, leonhard2026tokenization, ma2025digital, cong2025tokenized, mafrur2026tokenized, cherkes2009liquidity. -->
-
----
-layout: seminar
-title: "Conclusion"
----
-
-# Conclusion
-
-<div class="seminar-block sem-bullet" style="top:128.15px;left:108.39px;right:auto;width:831.61px;">
-
-Onchain holdings require an incentive that covers onchain costs and priced risks
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:188.39px;left:108.39px;right:auto;width:831.61px;">
-
-Yield farming provides this incentive via an endogenous two-way positive externality
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:248.62px;left:108.39px;right:auto;width:831.61px;">
-
-Tighter regulation undermines this externality, limiting onchain investment
-
-</div>
-
-<div class="sem-box sem-blue" style="left:128.62px;top:342.92px;width:722.76px;height:85.75px;font-size:25.83px;">
-
-Sufficiently stringent regulation renders tokenization non-viable.
-
-</div>
-
-<!-- Source: files/seminar.pdf; numbered slide 25/25. Text and mathematics remain editable. -->
-
----
-layout: seminar-backup
-title: "Optimal Regulation"
-routeAlias: optimal-regulation
-hideInToc: true
-clicks: 1
----
-
-# Optimal Regulation
-
-<div class="seminar-block" style="top:60px;left:40px;right:auto;width:900px;font-size:17.22px;line-height:1.2;text-align:center;">
-
-Inspired by **Campello, Cong and Dietrich (2024)**:<br>*Regulatory uncertainty and fintech innovation*.
-
-</div>
-
-<img src="./images/optimal-regulation.png" alt="Optimal regulatory cap: higher estimates of innovation value move policy from a ban to intermediate regulation and full admission; greater baseline activity eventually leads to a ban." style="position:absolute;top:112px;left:40px;display:block;width:900px;height:300px;object-fit:contain;" />
-
-<div class="seminar-block" style="top:421px;left:170px;right:auto;width:350px;font-size:19.5px;line-height:1.2;text-align:center;">
-
-**Higher $m$:** more value from innovation favors looser regulation.
-
-</div>
-
-<div class="seminar-block" style="top:421px;left:530px;right:auto;width:350px;font-size:19.5px;line-height:1.2;text-align:center;">
-
-**Higher $Q_0$:** tokenization adds less innovation value; eventually a ban.
-
-</div>
-
-<div class="seminar-block sem-bullet" style="top:491px;left:108.39px;right:auto;width:831.61px;font-size:20.5px;" v-click="1">
-
-SEC 2026 exemption: regulator believes in innovation potential.
-
-</div>
-
-<!-- Unnumbered backup adapted from slides_old.md, slide 26, "Three regulatory regimes". -->
-<!-- Campello, Murillo; Cong, Lin William; Dietrich, Diemo (2024). Regulatory uncertainty and fintech innovation. FEB-RN Research Paper No. 15. -->
-
----
-layout: seminar-backup
-title: "Optimal Regulation"
-routeAlias: optimal-regulation-frictions
-hideInToc: true
----
-
-# Optimal Regulation
-
-<figure style="position:absolute;top:65px;left:30px;width:450px;margin:0;">
-<figcaption style="margin-bottom:3px;font-size:19.5px;line-height:1.2;text-align:center;">
-
-Issuer's opportunity cost $\underline U$
-
-</figcaption>
-<img src="./images/optimal-regulation-opportunity-cost.png" alt="Issuer opportunity cost: regulation initially loosens to sustain activity, then tokenization is banned." style="display:block;width:100%;height:180px;object-fit:contain;" />
+<div class="profile-mixture-layout">
+<figure>
+<svg viewBox="0 0 850 660" role="img" aria-label="The paper's two liquidity profiles: a spread out profile kappa one and a concentrated profile kappa two">
+<image href="./images/CL_numerical_profiles.png" x="0" y="0" width="1760" height="660" />
+</svg>
 </figure>
+<div>
 
-<figure style="position:absolute;top:65px;left:500px;width:450px;margin:0;">
-<figcaption style="margin-bottom:3px;font-size:19.5px;line-height:1.2;text-align:center;">
+- Fix two profiles with same initial LPs wealth
 
-Onchain risk premium $\xi$
+$$
+X_0>0.
+$$
 
-</figcaption>
-<img src="./images/optimal-regulation-risk-premium.png" alt="Onchain risk premium: regulation initially loosens to sustain activity, then tokenization is banned." style="display:block;width:100%;height:180px;object-fit:contain;" />
-</figure>
+- Compute equilibrium distribution of capital between the two profiles $\theta$:
 
-<figure style="position:absolute;top:279px;left:30px;width:450px;margin:0;">
-<figcaption style="margin-bottom:3px;font-size:19.5px;line-height:1.2;text-align:center;">
+$$
+\begin{gathered}
+\kappa_\theta(F)=(1-\theta)\kappa_1(F)+\theta\kappa_2(F),\\[0.3em]
+\theta\in[0,1].
+\end{gathered}
+$$
 
-Adverse selection cost $\delta$
+<v-click :at="1">
 
-</figcaption>
-<img src="./images/optimal-regulation-adverse-selection.png" alt="Adverse selection cost: regulation initially loosens to sustain activity, then tokenization is banned." style="display:block;width:100%;height:180px;object-fit:contain;" />
-</figure>
+- **Free entry** determines concentration at this fixed initial wealth:
 
-<figure style="position:absolute;top:279px;left:500px;width:450px;margin:0;">
-<figcaption style="margin-bottom:3px;font-size:19.5px;line-height:1.2;text-align:center;">
+$$
+\frac{\mathcal V[\kappa({\theta^\star})]}{X_0}=R.
+$$
 
-Value extracted from traders $\gamma$
 
-</figcaption>
-<img src="./images/optimal-regulation-value-extraction.png" alt="Value extracted from traders: regulation initially loosens to sustain activity, then tokenization is banned." style="display:block;width:100%;height:180px;object-fit:contain;" />
-</figure>
 
-<div class="seminar-block" style="top:500px;left:40px;right:auto;width:900px;font-size:18.5px;line-height:1.2;text-align:center;">
-
-The regulator first **loosens regulation** to sustain activity,<br>then **bans tokenization** when social benefits are too small.
+</v-click>
 
 </div>
+</div>
 
-<!-- Unnumbered backup adapted from slides_old.md, slide 27, "Frictions". -->
+<!--
+Duration: 90 seconds.
+Speaking schedule: 29:30–31:00. Cumulative: 31:00.
+Source: OR Revision 1/paper_revised.tex:943–959; eq:CL:mixture; eq:CL:entry; def:CL:equilibrium; 1110.
+The left panel repeats the two profiles from fig:CL:numerical-profiles
+(1315–1332), cropping the left panel of CL_numerical_profiles.png.
+In stage one, competitive liquidity provision is characterised by a free entry return condition within a prescribed family of profiles.
+Linearity of the reserve representation gives X_{kappa_theta}(F_0) = X_0. Under the initial hedge, the initial combined DEX and CEX wealth equals X_0 for every weight.
+All profiles are compared under the same horizon, price dynamics, fees, CEX trading costs, and risk penalties.
+V[kappa] is the expected PnL from supplying the profile and implementing the optimal stage two strategy. This condition determines the equilibrium composition of liquidity within the mixture family.
+For profiles symmetric in log price around F_0, F_0 Y_{kappa_i}(F_0) = X_0. Every mixture then has the same initial DEX reserves and initial CEX hedge. The DEX deposit has value 2 X_0, and the combined initial DEX and CEX wealth used in the return condition equals X_0.
+Stage one is the free entry return condition within the prescribed family, rather than maximisation of the mixture weight.
+-->
 
----
-layout: primer-backup
-title: "Backup: Equity Tokenization"
-hideInToc: true
-routeAlias: primer
----
-<img src="./images/equity-tokenization-primer/page-01.svg" alt="Equity Tokenization" />
+<!-----
+class: discussion paper-talk math-dense
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 1. Original footer number removed. -->
+# Stage one: equilibrium
 
----
-layout: primer-backup
-title: "Backup: Five Questions — Overview"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-02.svg" alt="Five Questions — Overview" />
+<div class="prop-box">
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 2. Original footer number removed. -->
+- Optimal replication strategy:
 
----
-layout: primer-backup
-title: "Backup: Five Questions — What Is Tokenization?"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-03.svg" alt="Five Questions — What Is Tokenization?" />
+$$
+\begin{aligned}
+Q_t^{\star,\kappa_\theta}&=(1-\theta)Q_t^{\star,1}+\theta Q_t^{\star,2}\qquad\qquad
+\nu_t^{\star,\kappa_\theta}&=(1-\theta)\nu_t^{\star,1}+\theta\nu_t^{\star,2}.
+\end{aligned}
+$$
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 3. Original footer number removed. -->
+<br>
 
----
-layout: primer-backup
-title: "Backup: What Is Tokenization?"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-04.svg" alt="What Is Tokenization?" />
+<v-click :at="1">
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 4. Original footer number removed. -->
 
----
-layout: primer-backup
-title: "Backup: Three Tokenization Models"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-05.svg" alt="Three Tokenization Models" />
+- Expected PnL with optimal risk offsetting:
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 5. Original footer number removed. -->
+$$
+\mathcal V[\kappa]=\mathbb E\!\left[\int_0^T
+\left\{\left(\gamma-\frac{\sigma^2}{4}\right)\kappa(F_t)\sqrt{F_t}
+-\eta\big(\nu_t^{\star,\kappa}\big)^2\right\}\,dt\right].
+$$
 
----
-layout: primer-backup
-title: "Backup: Synthetic Tokens: Price Exposure, Not Ownership"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-06.svg" alt="Synthetic Tokens: Price Exposure, Not Ownership" />
+</v-click>
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 6. Original footer number removed. -->
+<br>
 
----
-layout: primer-backup
-title: "Backup: Five Questions — Why Tokenize?"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-07.svg" alt="Five Questions — Why Tokenize?" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 7. Original footer number removed. -->
+<v-click :at="2">
 
----
-layout: primer-backup
-title: "Backup: Who Owns Your Shares Today?"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-08.svg" alt="Who Owns Your Shares Today?" />
+- Competitive entry determines $\theta^\star$:
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 8. Original footer number removed. -->
+$$
+(1-\theta^\star)\mathcal V_1+\theta^\star\mathcal V_2
++H\theta^\star(1-\theta^\star)=RX_0.
+$$
 
----
-layout: primer-backup
-title: "Backup: Purported Benefits of Tokenization"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-09.svg" alt="Purported Benefits of Tokenization" />
+<br>
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 9. Original footer number removed. -->
+
+
+</v-click>
+</div>
+
+Duration: 80 seconds.
+Speaking schedule: 31:00–32:20. Cumulative: 32:20.
+Source: OR Revision 1/paper_revised.tex:1041–1082; prop:CL:value; eq:CL:value; eq:CL:H; eq:CL:mixture-controls; eq:CL:mixture-value.
+Write V_i = V[kappa_i], Q^{star,i} = Q^{star,kappa_i}, and nu^{star,i} = nu^{star,kappa_i}.
+The first term in the value expression is fee revenue net of adverse selection costs. Both components depend on depth at the prevailing price. The second term is the cost of executing the optimal strategy in the CEX.
+The running and terminal penalties affect this return through the optimal CEX strategy; they are not deducted as cash costs from this PnL.
+The tradeoffs are the same as in CPMs, with exposure determined by the entire liquidity profile and fee revenue determined by active depth.
+The reserve maps and initial hedge are linear in kappa. Consequently, the replication component and optimal CEX strategy are linear in the liquidity profile.
+The term H theta(1-theta) measures the gain from combining the two profiles. Convex execution costs generate the additional return because the trading rate for the mixture is the weighted average of the endpoint trading rates.
+When H > 0, expected PnL is strictly concave in theta.
+-->
 
 ---
-layout: primer-backup
-title: "Backup: Five Questions — Policy Actions"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-10.svg" alt="Five Questions — Policy Actions" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 10. Original footer number removed. -->
+# Equilibrium concentration
 
----
-layout: primer-backup
-title: "Backup: Proposed Transfer Agent Rules (September 2026)"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-11.svg" alt="Proposed Transfer Agent Rules (September 2026)" />
+- Two profiles with identical initial reserves
+  - $\theta=0$: spread out profile $\kappa_1$
+  - $\theta=1$: concentrated profile $\kappa_2$.
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 11. Original footer number removed. -->
 
----
-layout: primer-backup
-title: "Backup: SEC Innovation Exemption (September 2026)"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-12.svg" alt="SEC Innovation Exemption (September 2026)" />
+<div class="profile-mixture-layout">
+<figure>
+<svg viewBox="0 0 650 660" role="img" aria-label="The paper's two liquidity profiles: a spread out profile kappa one and a concentrated profile kappa two">
+<image href="./images/CL_numerical_profiles.png" x="0" y="0" width="1760" height="660" />
+</svg>
+</figure>
+</div>
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 12. Original footer number removed. -->
 
----
-layout: primer-backup
-title: "Backup: Issuers Can Say No"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-13.svg" alt="Issuers Can Say No" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 13. Original footer number removed. -->
 
----
-layout: primer-backup
-title: "Backup: Issuers Object to Third-party Tokenization"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-14.svg" alt="Issuers Object to Third-party Tokenization" />
-
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 14. Original footer number removed. -->
+<!--
+Duration: 45 seconds.
+Speaking schedule: 33:30–34:15. Cumulative: 34:15.
+Source: OR Revision 1/paper_revised.tex:1315–1332; fig:CL:numerical-profiles.
+Only the left panel with the two liquidity profiles is shown; the return-versus-weight panel is cropped out.
+Set F_0 = X_0 = T = 1. The broad profile and concentrated profile are
+$$
+\kappa_i(F)=\frac{\mathbf 1_{\{e^{-w_i}<f\leq e^{w_i}\}}}
+{1-e^{-w_i/2}},\qquad w_1=1,\quad w_2=0.1.
+$$
+Both profiles have initial reserves X = Y = 1 and initial CEX hedge Q_0 = -1. Initial combined DEX and CEX wealth is 1. Changes in theta change concentration and preserve initial capital and holdings.
+Default parameters are sigma = 0.2, gamma = 0.05, phi = 100, eta = 0.01, alpha = 1, and R = 0.02.
+Concentration increases depth near the initial price and exposes liquidity provision to larger reserve adjustments within the active range.
+The required return lies strictly between the endpoint returns. Concavity and this strict endpoint ordering give a unique equilibrium weight, approximately 0.57.
+-->
 
 ---
-layout: primer-backup
-title: "Backup: Five Questions — How Is It Going?"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-15.svg" alt="Five Questions — How Is It Going?" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 15. Original footer number removed. -->
+# Equilibrium concentration 
 
----
-layout: primer-backup
-title: "Backup: Equity Tokenization Remains Trivial in Scale"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-16.svg" alt="Equity Tokenization Remains Trivial in Scale" />
+<img src="./images/CL_numerical_comparative_statics.png" style="display: block; height: 235px; margin: 0 auto;" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 16. Original footer number removed. -->
+<v-click :at="1">
 
----
-layout: primer-backup
-title: "Backup: Nearly All Tokenized Stocks Are Synthetic"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-17.svg" alt="Nearly All Tokenized Stocks Are Synthetic" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 17. Original footer number removed. -->
+
+
+</v-click>
+
+<!--
+Duration: 40 seconds.
+Speaking schedule: 34:15–34:55. Cumulative: 34:55.
+Source: OR Revision 1/paper_revised.tex:1334–1344; fig:CL:numerical-statics.
+Each panel varies one primitive and holds the other parameters at the defaults. The marked point corresponds to the default parameters. Each displayed parameter value gives a unique interior equilibrium.
+The optimal CEX strategy is recomputed as volatility, risk aversion, and CEX trading costs vary.
+Higher risk aversion induces closer replication of inventory exposure and increases the associated execution costs. Higher CEX trading costs also reduce returns from concentrated liquidity over the displayed range.
+These examples show how the cost of offsetting inventory risk shapes the distribution of liquidity across prices.
+The numerical calculations use a deterministic approximation of the optimal CEX strategy in log price and the exact expected active depth under geometric Brownian motion. The paper uses 8,192 time steps and 1,601 log price nodes, with Richardson extrapolation in time.
+All admissible roots of the quadratic return condition are evaluated. At each displayed parameter value, the concentrated profile earns less than R and the spread out profile earns more than R. Refinements change equilibrium weights by less than 0.0002 at the default and the endpoints of each displayed range.
+-->
 
 ---
-layout: primer-backup
-title: "Backup: Tokenized Stocks Barely Trade"
-hideInToc: true
+section: Private information
 ---
-<img src="./images/equity-tokenization-primer/page-18.svg" alt="Tokenized Stocks Barely Trade" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 18. Original footer number removed. -->
+# Price information
 
----
-layout: primer-backup
-title: "Backup: Weekend AMC Token Price Spike"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-19.svg" alt="Weekend AMC Token Price Spike" />
+## Stage two: hedging
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 19. Original footer number removed. -->
+- LPs can use a private signal about the drift of fundamentals:
 
----
-layout: primer-backup
-title: "Backup: Five Questions — Why Is It Going That Way?"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-20.svg" alt="Five Questions — Why Is It Going That Way?" />
+$$
+\mathrm dF_t=A_tF_t\,\mathrm dt+\sigma F_t\,\mathrm dW_t.
+$$
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 20. Original footer number removed. -->
+- FBSDE:
 
----
-layout: primer-backup
-title: "Backup: Why Hold Securities Onchain?"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-21.svg" alt="Why Hold Securities Onchain?" />
+$$
+\begin{cases}
+\mathrm dQ_t=\nu_t^\star\,\mathrm dt,\qquad Q_0=-Y_0,\\[0.4em]
+2\eta\,\mathrm d\nu_t^\star=\big(-A_tF_t+\phi(Y_t+Q_t)\big)\,\mathrm dt+\mathrm dM_t,\\[0.4em]
+\nu_T^\star=-\dfrac{\alpha}{2\eta}(Y_T+Q_T).
+\end{cases}
+$$
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 21. Original footer number removed. -->
+<!--
+Source: OR Revision 1/paper_revised.tex, eq:FBSDE no transient,
+lines 1962–1975. The signal adds -A_t F_t to the backward drift;
+inventory dynamics and the terminal condition are unchanged.
+M is a martingale with square-integrable terminal value, as in the
+public-information FBSDE already introduced.
+-->
 
 ---
-layout: primer-backup
-title: "Backup: Incremental Onchain Incentive"
-hideInToc: true
----
-<img src="./images/equity-tokenization-primer/page-22.svg" alt="Incremental Onchain Incentive" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 22. Original footer number removed. -->
+# Price information
+
+## Stage two: hedging
+
+
+- With private information, the optimal trading speed is:
+
+$$
+\begin{aligned}
+\nu_t^\star={}&\underbrace{P(t)Q_t
+-\frac1{2\eta}\mathbb E\!\left[
+\phi\int_t^T\widetilde P(t,s)Y_s\,\mathrm ds
++\alpha\widetilde P(t,T)Y_T\,\middle|\,\mathcal F_t\right]}_{\text{replication component}}\\[0.7em]
+&+\underbrace{\frac1{2\eta}\mathbb E\!\left[
+\int_t^T\widetilde P(t,s)A_sF_s\,\mathrm ds
+\,\middle|\,\mathcal F_t\right]}_{\text{speculative component}}.
+\end{aligned}
+$$
+
+
+- Replication anticipates future DEX reserves
+
+
+<!--
+Duration: 65 seconds.
+Speaking schedule: 35:35–36:40. Cumulative: 36:40.
+Source: OR Revision 1/paper_revised.tex, eq:signal:CFM-hedging,
+eq:signal:CL-ell, lines 1363–1373, 1405–1412 and 1440–1445.
+The kernel and inventory feedback coefficient remain those already defined.
+Both channels depend on information: the additional conditional expectation
+exploits drift, and expected future reserves in the replication term also change
+with the signal. The same strategy applies to a supplied CL profile after
+substituting its integral reserve map. The full CL adaptation is given in the paper.
+-->
 
 ---
-layout: primer-backup
-title: "Backup: The Role of Regulation"
-hideInToc: true
+class: discussion paper-talk private-entry-slide
 ---
-<img src="./images/equity-tokenization-primer/page-23.svg" alt="The Role of Regulation" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 23. Original footer number removed. -->
+# Stage one: equilibrium
+
+## Stage one: equilibrium
+
+- Expected PnL, with $\Pi_t=\gamma\kappa\sqrt{F_t}$:
+
+$$
+\mathcal V[\kappa]=\mathbb E\!\left[\int_0^T\left\{
+\Pi_t-\frac{\sigma^2}{4}\kappa\sqrt{F_t}
++A_tF_t(Y_t+Q_t^\star)-\eta(\nu_t^\star)^2
+\right\}\,\mathrm dt\right].
+$$
+
+- Free entry equates the expected return to $R$:
+
+$$
+\frac{\mathcal V[\kappa^\star]}{\kappa^\star\sqrt{F_0}}=R.
+$$
+
+
+
+<!--
+Duration: 65 seconds.
+Speaking schedule: 36:40–37:45. Cumulative: 37:45.
+Source: OR Revision 1/paper_revised.tex, eq:signal:CPM-processes,
+eq:signal:CPM-entry, eq:signal:CL-value, lines 1375–1402, 1426–1435
+and 1437–1446; proof:prop:liq no hedge, lines 2154–2227.
+Here Y_t=kappa/sqrt(F_t). The displayed PnL is the constant-profile
+specialisation of the paper's signal-case CL value formula and is equivalent
+to its implicit CPM entry equation in the paper. C describes the
+replication strategy per unit of depth; D describes speculation.
+With information, C_t^nu is computed from signal-adjusted expected future
+reserves. D_t^nu is the speculative trading rate, including inventory feedback.
+Neither coefficient depends on depth. The additional inventory coefficient
+used in the paper's derivation is not needed for this main-slide PnL formula.
+Existence still requires the endpoint returns to bracket R. The paper proves
+that return is strictly decreasing in depth even with the signal, giving
+uniqueness when an admissible equilibrium exists.
+The signal affects expected future reserves as well as directional profits.
+For CL profiles, the mixture representation and entry characterisation remain
+valid with the signal-adjusted PnL; the full expressions are given in the paper.
+-->
 
 ---
-layout: primer-backup
-title: "Backup: Regulation in Practice: Volume Caps"
-hideInToc: true
+class: discussion paper-talk private-signal-figure
 ---
-<img src="./images/equity-tokenization-primer/page-24.svg" alt="Regulation in Practice: Volume Caps" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 24. Original footer number removed. -->
+# Comparative statics
+
+<img class="signal-comparison-chart" src="./images/CFM_signal_liquidity_comparison.png" alt="Equilibrium liquidity against the constant signal: the paper's default CEX cost produces an increasing curve; higher CEX costs produce a hump and then a decline over the same signal range" />
+
+- Speculative gains can support greater liquidity
+- Anticipated reserve adjustments raise risk-offsetting costs and can reduce liquidity
+
+<!--
+Duration: 70 seconds.
+Speaking schedule: 37:45–38:55. Cumulative: 38:55.
+Source: OR Revision 1/paper_revised.tex, eq:signal:CPM-entry,
+eq:signal:CFM-hedging, lines 1384–1402, 1437–1446, 1463–1466 and
+1541–1542. New numerical computation: talks/numerics/private_information.py
+and talks/numerics/private_information_results.json.
+The left panel uses the paper's default parameters and signal range. The right
+panel changes only eta to 0.5, holding phi and alpha fixed. This changes both
+risk-to-cost ratios and illustrates the two channels in the same revised model.
+Each point recomputes the optimal CEX strategy and solves the free-entry return
+condition. These are newly computed curves, not an unchanged paper figure.
+In the higher-cost case, kappa is about 0.889 at A=0 and 0.723 at A=0.5;
+it first rises to approximately 0.967 near A=0.133. All displayed equilibria
+are unique and inside [0.1,100]. Panels have separate vertical scales.
+At the high-cost zero-signal depth kappa=0.888914 held fixed, increasing A
+from 0 to 0.5 raises expected execution costs from 0.017690 to 0.030384.
+Fee income rises from 0.044335 to 0.050364, and speculative signal gains
+also rise, but the fixed-depth financial return falls from 2% to 1.3012%.
+The saved numerical results give the full fees, LVR, signal and cost decomposition.
+Interpret the downturn over the displayed range, rather than as an eventual
+collapse for arbitrarily large positive signals. Speculative gains remain in
+the financial PnL and can dominate again outside the displayed range.
+-->
+
 
 ---
-layout: primer-backup
-title: "Backup: Stringent Regulation Undermines Tokenization"
-hideInToc: true
+layout: end
 ---
-<img src="./images/equity-tokenization-primer/page-25.svg" alt="Stringent Regulation Undermines Tokenization" />
 
-<!-- Backup source: files/equity-tokenization-primer.pdf, page 25. Original footer number removed. -->
+## Conclusions
+
+<br>
+
+Liquidity supply is a risk management tool:
+
+Greater inventory exposure implies higher expected replication costs $\implies$ liquidity supply controls the scale of inventory exposure
+
+<br><br>
+
+Liquidity concentration is a risk management tool:
+
+Greater concentration $\implies$ greater inventory exposure $\implies$ higher expected replication costs $\implies$ 
+
+
+<br><br>
+
+Private information affects speculative gains and anticipated risk-offsetting costs
+
+
+<!--
+Duration: 30 seconds.
+Speaking schedule: 38:55–39:25. Cumulative: 39:25.
+Source: OR Revision 1/paper_revised.tex, lines 120, 344, 619,
+1262, 1341–1344 and 1437–1446.
+Return to the central contribution. In the CFM the combined initial capital
+adjusts with depth. In the concentrated-liquidity exercise capital is fixed and
+the equilibrium mixture changes concentration. Both are obtained after solving
+liquidity taking and costly dynamic risk offsetting by backward induction.
+End of the talk.
+-->
