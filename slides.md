@@ -1006,10 +1006,10 @@ The model considers a deterministic, bounded, measurable profile held fixed over
 class: discussion paper-talk math-dense
 ---
 
-# Stage three: fees
+# Stage two & three
 
 
-- Fee revenue depends on active depth $\kappa(F_t)$ at the current price
+- Stage three: fee revenue depends on active depth $\kappa(F_t)$ at the current price
 
 <div class="liquidity-profile-layout">
 <figure>
@@ -1032,6 +1032,7 @@ $$
 </div>
 </div>
 
+- Stage two (hedging): same objective, with $Y_t=Y_\kappa(F_t)$
 
 <!--
 Duration: 60 seconds.
@@ -1044,11 +1045,9 @@ The LT balances private utility against the proportional fee and the execution c
 At tick boundaries, the identities use derivatives from the chosen active interval. For general profiles the corresponding identities hold almost everywhere at positive active depth.
 At prices with zero active depth, local noise trading volume and fee revenue are set equal to zero.
 Expected cumulative fee revenue is gamma E[integral_0^T kappa(F_t) sqrt(F_t) dt].
--->
 
----
+
 class: discussion paper-talk math-dense
----
 
 # Stage two: hedging
 
@@ -1078,7 +1077,7 @@ $$
 
 </div>
 
-
+-->
 
 <!--
 Duration: 80 seconds.
