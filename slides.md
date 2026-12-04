@@ -13,7 +13,7 @@ themeConfig:
   paginationY: disabled
   paginationPagesDisabled: [1]
 infoLine: true
-date: '18/10/2026'
+date: '04/12/2026'
 drawings:
   enabled: false
 mdc: true
