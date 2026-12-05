@@ -1,6 +1,6 @@
-# Equilibrium Liquidity and Risk Offsetting in Decentralised Markets
+# The Macroeconomics of Proof-of-Stake blockchains
 
-Slidev presentation by Fayçal Drissi, Sebastian Jaimungal, and Xuchen Wu.
+Slidev mini-course by Fayçal Drissi.
 
 [Open the presentation](https://www.faycaldrissi.com/temp-talk/)
 
